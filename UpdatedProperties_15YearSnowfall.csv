@@ -1,0 +1,198 @@
+﻿Customer,HQ Region ,Property,Property Region (When Bid),Property Type,Complexity (1-5),Total Acreage,Address,City,State,Zip,Avg Snowfall (15-Year),SubContractor Price Per Acre,Sidewalk Acreage
+Brixmor Property Group,Central,Middletown Plaza,East,Retail,3,10.82,1425 NJ-35,Middletown ,NJ,7748,28.3,6010,0.7
+Brixmor Property Group,Central,Collegetown Shopping Center,Philly Metro,Retail,3,14.56,731 Delsea Dr,Glassboro ,NJ,8028,22.2,4258,0.76
+Wolf Commercial Real Estate (WCRE),Philly Metro,999 Route 73,Philly Metro,Medical,2,2.76,999 Route 73,Marlton,NJ,8053,24.6,6521,0.08
+"Seyon Management, LLC",National,824 East Gate ,Philly Metro,Office,1,1.57,824 East Gate Drive,Mount Laurel,NJ,8054,24.6,9652,0.05
+Wolfson Group Inc.,Central,Audubon Crossings,Philly Metro,Retail,2,23.56,130 Blackhorse Pk,Audubon,NJ,8106,19.8,2939,1.23
+Acadia Realty Trust,National,Marketplace of Absecon,East,Retail,3,8.18,636-682 White Horse Pike,Absecon,NJ,8201,19.4,4875,0.48
+Wolfson Group Inc.,Central,Oak Tree Plaza,East,Retail,2,17.5,6801 Black Horse Pk,Egg Harbor Twp,NJ,8234,19.4,4000,0.3
+Brixmor Property Group,Central,Rio Grande Plaza,National ,Retail,1,7.72,1500 S Route 47,Rio Grande,NJ,8242,15.4,4262,0.3
+Brixmor Property Group,Central,Ocean Heights Plaza,East,Retail,4,12.73,319 New Rd,Somers Point,NJ,8244,19.4,3848,1.31
+Wolf Commercial Real Estate (WCRE),Philly Metro,76 West Landis,East,Retail,1,2.54,76 West Landis Ave ,Vineland,NJ,8360,20.2,5896,0.28
+Jones Lang LaSalle (JLL),Philly Metro,Mercer HRP Logistics Park (Lamberton),Philly Metro,Industrial,3,31.22,1365 Lamberton Rd,Hamilton Twp,NJ,8611,25.3,3980,0.43
+Brixmor Property Group,Central,Old Bridge Gateway,National ,Retail,4,13.97,1000-1074 Route 9,Old Bridge,NJ,8857,28.3,6409,0.51
+Denholtz Properties,East,1550 Valley Center Pkwy,North,Industrial,1,1.57,1550 Valley Center Pkwy,Bethlehem ,PA,18017,33.1,10202,0.14
+Denholtz Properties,East,1560 Valley Center Pkwy,North,Industrial,1,1.76,1560 Valley Center Pkwy,Bethlehem ,PA,18017,33.1,10803,0.13
+Brixmor Property Group,Central,Lehigh Shopping Center,North,Retail,3,22.95,2100-2184 W Union Blvd,Bethlehem,PA,18018,33.1,4836,0.92
+Brixmor Property Group,Central,Whitehall Square,North,Retail,3,16.75,2180 MacArthur Rd,Whitehall,PA,18052,33.1,4477,0.87
+Denholtz Properties,East,2201 Hangar Place,North,Industrial,1,1.31,2201 Hangar Place,Allentown ,PA,18109,33.1,9877,0.04
+Denholtz Properties,East,2202 Hangar Place,North,Industrial,1,1.19,2202 Hangar Place,Allentown ,PA,18109,33.1,9768,0.03
+Denholtz Properties,East,754 Roble Road,North,Industrial,1,1.23,754 Roble Road,Allentown ,PA,18109,33.1,9751,0.03
+Denholtz Properties,East,944 Marcon Blvd,North,Industrial,1,1.43,944 Marcon Blvd,Allentown ,PA,18109,33.1,9748,0.05
+Denholtz Properties,East,954 Marcon Blvd,North,Industrial,1,1.88,954 Marcon Blvd,Allentown ,PA,18109,33.1,9749,0.03
+Denholtz Properties,East,964 Marcon Blvd,North,Industrial,1,1.31,964 Marcon Blvd,Allentown ,PA,18109,33.1,9749,0.04
+Denholtz Properties,East,974 Marcon Blvd,North,Industrial,1,1.12,974 Marcon Blvd,Allentown ,PA,18109,33.1,9752,0.05
+Goodman Properties,Central,Airport Associates,North,Retail,4,35.82,910 Airport Center Rd,Allentown,PA ,18109,33.1,5277,1.88
+Goodman Properties,Central,Airport Point,North,Retail,1,0.74,1870 Airport Rd,Allentown,PA ,18109,33.1,8513,0.11
+Goodman Properties,Central,Skyline Realty Partners LP,Central,Retail,1,2.43,280 West Butler Pike,Chalfont,PA,18914,29,4502,0.19
+Brixmor Property Group,Central,Village at Newtown ,Central ,Retail,5,14.93,2800 S Eagle Rd,Newtown,PA,18940,27.3,7034,1.83
+American Development Co. (ADCO),Central,Quakertown Plaza,Central,Retail,2,15.8,1465 West Broad St,Quakertown,PA,18951,33.6,3481,0.45
+Wolfson Group Inc.,Central,Richland Crossings ,Central,Retail,2,29.38,195 North West End Blvd,Quakertown,PA,18951,33.6,3234,1.15
+Grand View Health (GVH),Central,Grand View Hospital & Outpatient Center,Central,Medical,4,15.1,700 & 915 Lawn Ave ,Sellersville ,PA,18960,33.6,6888,0.83
+Goodman Properties,Central,511 2nd Street Realty Partners ,Central,Retail,1,0.51,511 2nd Street Pike,Southampton,PA,18966,26.6,21594,0.05
+Goodman Properties,Central,Roslyn Associates,Central,Retail,1,3.85,2350 Susquehanna Road,Abington,PA,19001,26.5,7530,0.27
+Cushman & Wakefield,Central,Spring House Innovation Park,Central,Flex,5,23.05,727 Norristown Rd,Lower Gwynedd,PA,19002,26.5,4921,2.8
+Goodman Properties,Central,Maverick Main Line,Central,Retail,1,0.96,101 W City Ave,Bala Cynwyd,PA ,19004,24.9,22967,0.16
+Goodman Properties,Central,Chesterman,Philly Metro,Retail,1,1.42,1919 W 9th St,Chester,PA,19013,20.1,9273,0.11
+"Merion Commercial Realty, Inc.",Philly Metro,Cambridge Square,Philly Metro,Retail,1,4.26,4811 Edgemont Ave,Brookhaven,PA,19015,20.1,8396,0.26
+Somerset Properties,Central,1100 Virginia Drive,Central,Office,4,27.66,1100 Virginia Drive,Fort Washington,PA,19034,26.5,3796,1.51
+Wolfson Group Inc.,Central,MacDade Mall,Philly Metro,Retail,1,11.59,2600 MacDade Blvd,Holmes,PA,19043,20.1,4485,0.69
+Goodman Properties,Central,Horsham Realty Partners,Central,Retail,1,6.7,100 Welsh Road,Horsham,PA,19044,26.5,6313,0.7
+Goodman Properties,Central,Welsh Road Partners LLC; Chase Bank  ,Central,Retail,1,0.7,136 Welsh Road,Horsham,PA,19044,26.5,1486,0.12
+Goodman Properties,Central,West Gate Realty Partners LP,Central,Retail,3,8.18,116-120 Welsh Road,Horsham,PA,19044,26.5,6269,0.48
+Heffernan & Partners ,Central,Babylon Business Campus,Central,Flex,3,24.14,903 Sheehy Drive,Horsham,PA,19044,26.5,4557,0.87
+Paramount Realty,West,Noble Town Center,Central,Retail,1,11.15,901 Old York Rd,Jenkintown,PA,19046,26.6,4483,0.65
+Goodman Properties,Central,Abington Crossing Associates,Central,Retail,1,2.16,2900 Moreland Rd,Willow Grove,PA,19090,26.5,9012,0.21
+Goodman Properties,Central,Good Mac Realty Partners LP,Central,Retail,2,17.6,3900 Welsh Road,Willow Grove,PA,19090,26.5,5453,1
+Goodman Properties,Central,NBA Development,Central,Retail,1,0.76,2610 Moreland Rd,Willow Grove,PA,19090,26.5,15205,0.09
+Goodman Properties,Central,Regency Square,Central,Retail,1,3.63,1025 Easton Rd,Willow Grove,PA,19090,26.5,7170,0.2
+"Merion Commercial Realty, Inc.",Philly Metro,9920 Bustleton,Philly Metro,Retail,1,2.63,9920 Bustleton Ave,Philadelphia,PA,19115,23.9,8759,0.03
+"Merion Commercial Realty, Inc.",Philly Metro,Alliance/SONO Condo Assn,Philly Metro,Retail,1,3.29,456 N 5th St,Philadelphia,PA,19123,19.8,18841,0.93
+Brixmor Property Group,Central,Ivyridge,Philly Metro,Retail,1,4.99,7162 Ridge Ave,Philadelphia,PA,19128,24.5,9011,0.41
+Wolfson Group Inc.,Central,Aramingo Crossings,Philly Metro,Retail,2,13.94,3800 Aramingo Ave,Philadelphia,PA,19137,22,5021,1.21
+Paramount Realty,West,Columbus Crossing,Philly Metro,Retail,2,9.08,1851 S Columbus Blvd,Philadelphia,PA,19148,19.8,5504,0.36
+"Merion Commercial Realty, Inc.",Philly Metro,Bells Corner,Philly Metro,Retail,1,2.97,8330 Bustleton Ave,Philadelphia,PA,19152,23.9,11794,0.53
+"J. Loew Property Management, Inc.",West,Ashbridge Square,West,Retail,3,21.39,965 East Lancaster Ave,Downingtown,PA,19335,26.6,3178,1.46
+Management Assistance Group (MAG),West,Brandywine Village Shopping Center,West,Retail,1,5.92,1257 Horseshoe Pike,Downingtown,PA,19335,26.6,5912,0.3
+Bozzuto,National,Ashbridge at Exton Apartments,West,Residential,2,8.2,109 Commerce Dr,Exton,PA,19341,26.6,8963,1.39
+Wolfson Group Inc.,Central,Main Street at Exton,West,Retail,5,45.18,128 Woodcutter St,Exton,PA,19341,26.6,5312,5.06
+Goodman Properties,Central,Provco Pinegood Atwater LP,West,Retail,1,2.08,615-630 N Morehall Rd,Malvern ,PA,19355,29.3,6252,0.18
+Wolfson Group Inc.,Central,Oxford Commons,West,Retail,2,20.57,800 Commons Dr,Oxford,PA,19363,26.6,3403,0.67
+Wolfson Group Inc.,Central,West Sadsbury Commons,West,Retail,2,30.71,100 Commons Dr,Parkesburg,PA,19365,26.6,2768,1.25
+Goodman Properties,Central,Southmont/CVS (Norristown),Central,Retail,1,1.24,1200 W Main St,Norristown,PA ,19401,27.2,8074,0.13
+"Newmark Group, Inc.",Central,Norristown Centre,Central,Retail,2,12.56,1880 Markley St,Norristown,PA,19401,27.2,3982,0.76
+"Prayosha Inv. & Man. Co., Inc.",Central,Dunkin' Donuts Norristown,Central,Retail,1,0.5,450 W Johnson Hwy,Norristown,PA,19401,27.2,4000,0.02
+Goodman Properties,Central,Blue Star Henderson,Central,Retail,1,2.54,125 DeKalb Pike,King of Prussia,PA,19406,27.2,7099,0.13
+Goodman Properties,Central,Pennback Holdings LP,Central,Retail,1,1.04,860 Penllyn Blue Bell Pike,Blue Bell,PA,19422,27.2,12933,0.06
+Goodman Properties,Central,Whitpain Realty Associates,Central,Retail,1,2.16,1510 DeKalb Pike,Blue Bell,PA,19422,27.2,6247,0.11
+Wolfson Group Inc.,Central,Hilltown Crossings,Central,Retail,2,21.92,1515 Bethlehem Pk,Hatfield,PA,19440,29,2965,0.66
+Brixmor Property Group,Central,North Penn Marketplace,Central,Retail,2,7.63,1551 S Valley Forge Rd,Lansdale,PA,19446,29,4915,0.26
+Goodman Properties,Central,GK Evans (Residence Inn),Central,Residential,1,2.1,1100 Bethlehem Pike,North Wales,PA,19454,29,9546,0.23
+Goodman Properties,Central,Gwynedd Crossing Shopping Center,Central,Retail,2,10.44,1210 Bethlehem Pike,North Wales,PA,19454,29,5745,0.73
+Kahn & Company Real Estate,Central,Higher Rock,Central,Retail,1,1.15,1006 Bethlehem Pike,North Wales,PA,19454,29,9778,0.12
+"MCB Property Management, LLC",National,Upland Square,Central,Retail,3,31.28,180 Upland Square Dr,Pottstown,PA,19464,29.2,3517,2.01
+Wolf Commercial Real Estate (WCRE),Philly Metro,400 Enterprise ,Central,Medical,1,1.61,400 Enterprise Drive ,Limerick ,PA,19468,29.2,9633,0.2
+Wolf Commercial Real Estate (WCRE),Philly Metro,475 Enterprise,Central,Medical,1,1.96,475 Enterprise Drive ,Limerick ,PA,19468,29.2,7891,0.21
+Management Assistance Group (MAG),West,Countyline Village Shopping Center,West,Retail,1,2.83,116 Countyline Rd,Boyertown,PA,19512,29.2,7078,0.15
+Wolfson Group Inc.,Central,Morgantown Crossings,West,Retail,2,22.09,100 Crossings Blvd,Elverson,PA,19520,26.6,3621,0.92
+Goodman Properties,Central,Woodmill Commons,West,Retail,1,6.01,1065 Woodland Rd,Wyomissing,PA,19610,30.1,6990,0.48
+"Allied Retail Properties, Inc.",National,Concord Gallery,National,Retail,1,4.78,3596-3662 Concord Pike,Talleyville,DE,19803,21.2,10167,0.34
+"Allied Retail Properties, Inc.",National,Concord North,National,Retail,1,9.18,4801-4807 Concord Pike,Talleyville,DE,19803,21.2,6880,0.18
+"Allied Retail Properties, Inc.",National,Merchant's Square,National,Retail,2,18.78,4301-4441 Governor Printz Blvd,Wilmington ,DE,19809,21.2,5527,0.81
+AmCap,National,The Shoppes at Brinton Lake,Philly Metro,Retail,3,10.61,951 Baltimore Pike,Glen Mills,PA,19342,21.2,5959,0.78
+"American Continental Properties, LLC",Philly Metro,Pennsville Marketplace,National,Retail ,1,6.34,709 Rte 49,Pennsville,NJ,8070,21.2,5990,0.23
+"American Continental Properties, LLC",Philly Metro,Pennsville Marketplace,National,Retail ,1,6.34,709 Rte 49,Pennsville,NJ,8070,21.2,6131,0.23
+"American Continental Properties, LLC",Philly Metro,Wishing Well Plaza,Philly Metro,Retail ,2,8.48,1817 Mount Holly Rd,Burlington,NJ,8016,24.4,4197,0.13
+"American Continental Properties, LLC",Philly Metro,Wishing Well Plaza,Philly Metro,Retail ,2,8.48,1817 Mount Holly Rd,Burlington,NJ,8016,24.4,4938,0.13
+"American Continental Properties, LLC",Philly Metro,Cumberland Crossing,National,Retail ,1,8.93,2231 N 2nd St,Millville,NJ,8332,20.2,4825,0.33
+"American Continental Properties, LLC",Philly Metro,Cumberland Crossing,National,Retail ,1,8.93,2231 N 2nd St,Millville,NJ,8332,20.2,5696,0.33
+"American Continental Properties, LLC",Philly Metro,Berlin Circle Plaza,Philly Metro,Retail ,4,16.37,200 Rte 73,West Berlin,NJ,8091,21.9,4021,0.79
+"American Continental Properties, LLC",Philly Metro,Berlin Circle Plaza,Philly Metro,Retail ,4,16.37,200 Rte 73,West Berlin,NJ,8091,21.9,4314,0.79
+Avir Realty Group,Central,2260-2270 Cabot Blvd,Central,Office,1,1.31,2260-2270 Cabot Blvd West,Langhorne,PA,19047,24.5,9684,0.06
+BC Property Management,Central,2137 Welsh Road,Philly Metro,Medical,1,0.76,2137 Welsh Rd,Philadelphia,PA,19115,23.9,16850,0.07
+BC Property Management,Central,2000 Grant Avenue,Philly Metro,Medical,1,0.79,2000 Grant Ave,Philadelphia,PA,19115,23.9,16361,0.04
+Bennett Williams Commercial,West,1205 Warren Ave ,Philly Metro,Retail,1,0.78,1205 Warren Ave ,Cherry Hill,NJ,8002,22,12850,0.05
+Brixmor Property Group,Central,Springfield Place,National ,Retail,1,2.08,727 Morris Turnpike,Springfield,NJ,7081,28.3,6031,0.08
+Brixmor Property Group,Central,Acme Clark,National ,Retail,1,3.09,Raritan Rd & Commerce Place,Clark,NJ,7006,28.3,7368,0.18
+Brixmor Property Group,Central,Tinton Falls Plaza,East,Retail,1,4.02,980 Shrewsbury Ave,Tinton Falls,NJ,7724,28.3,5579,0.12
+Brixmor Property Group,Central,Whitemarsh Shopping Center,Central,Retail,1,4.3,10 E Ridge Pike,Conshohocken,PA,19428,27.2,8356,0.25
+Brixmor Property Group,Central,Shops at Prospect,West,Retail,1,4.54,3985 Columbia Ave,Columbia,PA,17512,30.1,7910,0.18
+Brixmor Property Group,Central,Valley Fair,West,Retail,1,5.14,260 West Swedesford Rd,Devon,PA,19333,26.5,5122,0.28
+Brixmor Property Group,Central,Bennetts Mills Plaza,East,Retail,2,6.91,2275 W County Line Rd,Jackson,NJ,8527,28.3,5196,0.23
+Brixmor Property Group,Central,Collegeville Shopping Center,Central,Retail,1,7.5,731 Delsea Dr,Glassboro ,NJ,8028,22.2,5469,0.31
+Brixmor Property Group,Central,Plymouth Square,Central,Retail,1,8.5,20 Ridge Pike,Conshohocken,PA,19428,27.2,6614,0.78
+Brixmor Property Group,Central,County Line Plaza,Central,Retail,1,9.23,703 PA 113,Souderton,PA,18964,29,4536,0.39
+Brixmor Property Group,Central,Village West,North,Retail,2,9.38,3100 West Tilgham St,Allentown,PA,18104,33.1,6061,0.61
+Brixmor Property Group,Central,Shoppes At Valley Forge,Central,Retail,2,9.89,260 Schuylkill Road,Phoenixville,PA,19460,29.3,5142,0.8
+Brixmor Property Group,Central,New Britain Village Square,Central,Retail,3,10.44,4275 County Line Rd,Chalfont,PA,18914,29,5128,0.66
+Brixmor Property Group,Central,Hamilton Plaza,Philly Metro,Retail,1,10.49,1005 White Horse Ave,Hamilton,NJ,8610,25.3,4563,0.28
+Brixmor Property Group,Central,Laurel Square,East,Retail,2,16.21,1930 Rte 88,Brick,NJ,8724,28.3,3507,0.49
+Brixmor Property Group,Central,Roosevelt Mall,Philly Metro,Retail,4,16.29,2329 Cottman Ave,Philadelphia,PA,19149,22,5327,2.34
+Brixmor Property Group,Central,Roosevelt Mall,Philly Metro,Retail,4,16.29,2329 Cottman Ave,Philadelphia,PA,19149,22,6613,2.34
+Brixmor Property Group,Central,Barn Plaza,Central,Retail,4,16.72,1745 S Easton Rd,Doylestown,PA,18901,29,3221,0.55
+Brixmor Property Group,Central,Whitehall Square,North,Retail,3,16.75,2180 MacArthur Rd,Whitehall,PA,18052,33.1,4286,0.87
+Brixmor Property Group,Central,Warminster Towne Center,Central,Retail,2,17.2,918-982 West Street Rd,Warminster,PA,18974,26.5,4523,0.79
+Brixmor Property Group,Central,Bristol Park,Central,Retail,3,20.39,100 Commerce Circle,Bristol,PA,19007,24.5,3962,1.02
+Centennial,National,MarketFair,Philly Metro,Retail,2,15.02,3535 US Highway 1,Princeton,NJ,8540,25.3,5378,0.85
+Centennial,National,The Promenade Shops at Saucon Valley,North,Retail,5,34.12,2845 Center Valley Parkway,Center Valley,PA,18034,33.1,9997,5.06
+Danella Realty,Central,1515 Dekalb Pike,Central,Medical,1,0.69,1515 Dekalb Pike,Blue Bell,PA,19422,27.2,13426,0.06
+Danella Realty,Central,Shoppes at Blue Bell Corner,Central,Retail,1,0.84,851-881 W Butler Pike,Ambler,PA,19002,26.5,11738,0.04
+Denholtz Properties,East,83 S Commerce Way,North,Industrial,1,0.6,83 S Commerce Way,Bethlehem ,PA,18017,33.1,9578,0.08
+Denholtz Properties,East,87 S Commerce Way,North,Industrial,1,0.81,87 S Commerce Way,Bethlehem ,PA,18017,33.1,9573,0.03
+Denholtz Properties,East,85 S Commerce Way,North,Industrial,1,0.84,85 S Commerce Way,Bethlehem ,PA,18017,33.1,9572,0.02
+Denholtz Properties,East,7562 Penn Drive,North,Industrial,1,1.12,7562 Penn Drive,Allentown ,PA,18106,33.2,9575,0.03
+Denholtz Properties,East,7355 William Ave,North,Industrial,1,1.4,7355 William Ave,Allentown ,PA,18106,33.2,9576,0.02
+Denholtz Properties,East,7277 William Ave,North,Industrial,1,1.64,7277 William Ave,Allentown ,PA,18106,33.2,9573,0.03
+Denholtz Properties,East,89 S Commerce Way,North,Industrial,1,1.72,89 S Commerce Way,Bethlehem ,PA,18017,33.1,9575,0.03
+Denholtz Properties,East,969 Postal Rd,North,Industrial,1,2.06,969 Postal Rd,Allentown ,PA,18109,33.1,9573,0.05
+Denholtz Properties,East,7036 Snowdrift Rd,North,Industrial,1,2.51,7036 Snowdrift Rd,Allentown ,PA,18106,33.2,9575,0.1
+Denholtz Properties,East,57 S Commerce Way,North,Industrial,1,2.75,57 S Commerce Way,Bethlehem ,PA,18017,33.1,9574,0.04
+Diversified Management Plus,East,1000 Bishop Gate Blvd,Philly Metro,Office,1,2.28,1000 Bishop Gate Blvd,Mount Laurel,NJ,8054,24.6,6561,0.14
+Diversified Management Plus,East,1800/1810/1820 Commerce Center,Philly Metro,Office,1,5.74,1800/1810/1820 Commerce Center,Cherry Hill,NJ,8002,22,6255,0.41
+Diversified Management Plus,East,2000/4000/9000/10000/15000 Midlantic Dr,Philly Metro,Office,3,23.14,2000/4000/9000/10000/15000 Midlantic Dr,Mount Laurel,NJ,8054,24.6,3879,0.24
+Diversified Management Plus,East,Bala Plaza,Central,Office,5,29.4,251 St Asaphs Rd,Bala Cynwyd,PA,19004,24.5,7226,2.18
+FedEx,West,FedEx Warehouse 615 Aviation ,North,Industrial,2,15.61,615 Aviation Rd,Reading,PA,19605,30.1,5865,0.07
+Gigliotti Group Inc.,Central,Village Shires,Central,Retail,1,2.61,1470 Buck Road,Southampton,PA,18966,27.3,9973,0.3
+Gigliotti Group Inc.,Central,Summit Square Shopping Center,Central,Retail,2,8.85,3 Summit Square Ctr,Langhorne,PA,19047,24.5,5342,0.54
+Glazer Properties,National,Shops at City Line,Philly Metro,Retail,1,1.31,4500-4520 City Avenue,Philadelphia,PA,19131,24.5,13019,0.11
+Glazer Properties,National,Allentown Towne Center,North,Retail,1,19.1,4701-4713 W Tilghman St,Allentown,PA,19104,33.2,3196,0.26
+Goodman Properties,Central,"Samson Development Company, L.P. ",Philly Metro,Retail,1,0.41,1054-1056 Baltimore Pike,Springfield,PA,19046,23.9,17806,0.05
+Goodman Properties,Central,1100 Baltimore Pike,Philly Metro,Retail,1,0.46,1100 Baltimore Pike,Springfield,PA,19046,23.9,17171,0.07
+Goodman Properties,Central,"Newsquared Realty Partners, L.P.",Philly Metro,Retail,1,0.57,3511 West Chester Pike,Newtown Square,PA ,19073,26.5,16377,0.03
+Goodman Properties,Central,"North Baltimore Realty Associates, L.P.",Philly Metro,Retail,1,0.72,101-103 Baltimore Pike,Springfield,PA,19046,23.9,11636,0.08
+Helm Property Group,National,416 S Bethlehem Pike,Central ,Office,1,0.47,416 S Bethlehem Pike,Ambler,PA,19002,26.5,16641,0.08
+Helm Property Group,National,254 W Lancaster Ave,West,Office,1,0.71,254 W Lancaster Ave,Malvern,PA,19355,29.3,13018,0.03
+Helm Property Group,National,Lidl Plaza,East,Retail,1,4.73,3121 Fire Rd,Egg Harbor Twp,NJ,8234,19.4,4554,0.25
+Kairos,Central,2045 Wheatsheaf Ln,Philly Metro,Industrial,1,2.56,2045 Wheatsheaf Lane,Philadelphia ,PA,19124,22,6545,0.28
+Kairos,Central,11500 Roosevelt Blvd,Philly Metro,Industrial,1,2.93,11500 Roosevelt Blvd ,Philadelphia ,PA,19116,23.9,4091,0.02
+Kairos,Central,1771 Tomlinson Road,Philly Metro,Office,1,5.62,1771 Tomlinson Road,Philadelphia ,PA,19116,23.9,3876,0.06
+Kairos,Central,9901 Blue Grass Rd,Philly Metro,Industrial,1,7.3,9901 Bluegrass Road ,Philadelphia ,PA,19114,23.9,3402,0.07
+Kairos,Central,600-602 Office Center Dr,Central,Office,4,11.66,600-602 Office Center Dr,Fort Washington,PA,19034,26.5,6158,1
+Kairos,Central,"100, 200, 400 Commerce Dr",National,Office,2,12.15,"100, 200, 400 Commerce Dr",Newark,DE,19713,21.2,4758,0.43
+Katz Properties Retail (KPR Centers),Central ,The Shops at Blue Bell,Central,Retail,3,6.54,1760 Dekalb Pike,Blue Bell,PA,19422,27.2,5305,0.29
+Lamar Companies,National,Village at Cambridge Crossing,Philly Metro,Retail,2,10.58,4200 Dearborn Circle,Mount Laurel,NJ,8054,24.6,4808,0.89
+Legend Properties,Central,The Village of Taunton Forge,Philly Metro,Retail,2,8.08,200 Tuckerton Rd,Medford,NJ,8055,24.6,7802,0.59
+Madison Marquette,Philly Metro,Glen Eagle Square,Philly Metro,Retail,4,10.4,475-543 Wilmington Pike,Glen Mills,PA,19342,21.2,6366,0.53
+"NAI Geis Realty Group, Inc.",Philly Metro,1597 Medical Drive,Central,Medical,1,0.54,1597 Medical Drive,Pottstown,PA,19464,29.2,13829,0.02
+"NAI Geis Realty Group, Inc.",Philly Metro,2550-2650 Eisenhower Ave,Central,Office,1,2,2550-2650 Eisenhower Ave,Trooper,PA,19403,27.2,7185,0.21
+Paramount Realty,West,Shoppes at Shillington ,West,Retail,1,6.28,600 E Lancaster Ave,Shillington,PA,19607,30.1,4219,0.29
+Paramount Realty,West,Quarry Crossings,West,Retail,3,6.94,1300 N Charlotte St,Downingtown,PA,19335,26.6,3882,0.45
+Paramount Realty,West,North End Shopping Center,Central,Retail,1,7.01,1300 N Charlotte St,Pottstown,PA,19464,29.2,3945,0.34
+Paramount Realty,West,Lionville Shopping Center,West,Retail,1,7.16,126 Eagleview Blvd,Exton,PA,19341,26.6,3698,0.36
+Paramount Realty,West,Marketplace at Westtown ,West,Retail,1,8.15,1502 West Chester Pike,West Chester,PA,19380,29.3,4169,0.24
+Paramount Realty,West,Dreshertown Plaza ,Central,Retail,1,8.55,1650 Limekiln Pike,Dreshertown,PA,19025,26.5,4514,0.68
+Paramount Realty,West,Centre Square Commons ,Central,Retail,2,8.96,903 Dekalb Pike,Blue Bell,PA,19422,27.2,4973,1.24
+Paramount Realty,West,Festival at Exton,West,Retail,1,9.24,400 W Lincoln Hwy,Exton,PA,19341,26.6,3207,0.43
+Paramount Realty,West,Limerick Crossing,Central,Retail,1,9.34,5 W Ridge Pike,Limerick,PA,19468,29.2,4148,0.53
+Paramount Realty,West,Spring Towne Shopping Center,West,Retail,1,16.26,2631 Shillington Rd,Sinking Spring,PA,19608,30.1,3000,0.28
+Paramount Realty,West,Berkshire Square,West,Retail,1,17.53,1183 Berkshire Blvd,Wyomissing,PA,19610,30.1,3268,0.9
+Paramount Realty,West,Townsquare Plaza ,West,Retail,1,17.87,4300 N 5th Street Hwy,Temple,PA,19560,30.1,3307,1.23
+Scully Company,Central,Noble Plaza,Central,Office,1,2.35,801 Old York Rd,Jenkintown,PA,19046,26.6,6022,0.08
+"Secure Real Estate Management, L.P.",Central,New Garden Town Square,West,Retail,3,8.24,350 Scarlett Rd,Kennett Square,PA,19348,21.2,4198,0.27
+"Seyon Management, LLC",National,5 Chelsea Pkwy,Philly Metro,Industrial,1,0.83,5 Chelsea Pkwy,Boothwyn,PA,19061,20.1,13278,0.06
+"Seyon Management, LLC",National,780 Primos Ave,Philly Metro,Industrial,1,1.37,780 Primos Ave,Folcroft,PA,19032,20.1,9373,0.05
+"Seyon Management, LLC",National,1 Chelsea Pkwy,Philly Metro,Industrial,1,1.56,1 Chelsea Pkwy,Boothwyn,PA,19061,20.1,8344,0.05
+"Seyon Management, LLC",National,3 Chelsea Pkwy,Philly Metro,Industrial,1,1.63,3 Chelsea Pkwy,Boothwyn,PA,19061,20.1,7913,0.05
+"Seyon Management, LLC",National,7 Chelsea Pkwy,Philly Metro,Industrial,1,3.03,7 Chelsea Pkwy,Boothwyn,PA,19061,20.1,7585,0.13
+"Seyon Management, LLC",National,1 Judy Way,Philly Metro,Industrial,1,3.14,1 Judy Way,Aston,PA,19014,20.1,4442,0.07
+Site Centers,National,Echelon Village Plaza,Philly Metro,Retail,1,6,1120 White Horse Rd,Voorhees,NJ,8043,21.9,4887,0.31
+Site Centers,National,Hamilton Marketplace,Philly Metro,Retail,5,61.15,US 130 & Klockner Rd,Hamilton,NJ,8691,25.3,3768,4.04
+SVN Imperial Realty,North,4150 Easton Ave,North,Retail,1,0.5,4150 Easton Ave,Bethlehem,PA,18020,33.1,17745,0.07
+SVN Imperial Realty,North,2101 Emerick Blvd,North,Medical,1,1.31,2101 Emerick Blvd,Bethlehem,PA,18020,33.1,8770,0.15
+Wolf Commercial Real Estate (WCRE),Philly Metro,1 Holtec Dr,Philly Metro,Office,1,0.99,1 Holtec Dr,Marlton,NJ,8053,24.6,9611,0.05
+Wolf Commercial Real Estate (WCRE),Philly Metro,63 Kresson Rd,Philly Metro,Medical,1,0.99,63 Kresson Rd,Cherry Hill,NJ,8034,24.6,9973,0.06
+Wolf Commercial Real Estate (WCRE),Philly Metro,496 Kings Highway ,Philly Metro,Office,1,1.73,496 Kings Highway ,Cherry Hill,NJ,8034,24.6,7264,0.15
+Wolf Commercial Real Estate (WCRE),Philly Metro,1020-1060 Kings Highway,Philly Metro,Office,1,7.72,1020-1060 Kings Highway,Cherry Hill,NJ,8034,24.6,4728,0.36
+Wolfson Group Inc.,Central,Eddystone Crossings,Philly Metro,Retail,3,6.95,1570 Chester Pike,Eddystone,PA,19022,20.1,4197,0.43
+Goodman Properties,Central,Centre at Glen Burnie,National,Retail,1,12.70,6711 Ritchie Highway,Glen Burnie,MD,21061,21.2,"4,520 ",0.4
+Brixmor Property Group,Central,Shoppes at Valley Forge,West,Retail,1,10.27,260 Schuylkill Road,Phoenixville,PA ,19460,29.3,"4,534 ",0.3
+Metro Commercial Real Estate Inc.,Philly Metro,Henderson Square,Central,Retail,1,8.49,314 S Henderson Rd,King of Prussia,PA,19406,27.2,"4,743 ",0.25
+"Newmark Group, Inc.",Central,Norristown Centre,Central,Retail,1,12.56,1880 Markley St,Norristown,PA,19401,27.2,"4,479 ",0.2
+"J. Loew Property Management, Inc.",West,Ashbridge Square,West,Retail,1,21.39,965 East Lancaster Ave,Downingtown,PA,19335,26.6,"3,436 ",0.5
+Management Assistance Group (MAG),West,Paoli Corporate Center,West,Office,1,1.15,16 Industrial Blvd,Paoli,PA ,19301,29.3,"13,440 ",1
+"Paramount Realty Services, Inc.",East,Columbus Crossing,Philly Metro,Retail,1,9.08,1851 S Columbus Blvd,Philadelphia,PA,19148,19.8,"5,009 ",0.05
+Metro Commercial Real Estate Inc.,Philly Metro,Chesterbrook Village,West,Retail,1,2.10,500 Chesterbrook Blvd,Chesterbrook,PA,19087,26.5,"8,167 ",0.4
+Goodman Properties,Central,Glenolden Realty,Philly Metro,Retail,1,2.15,20 N MacDade Blvd,Glenolden,PA ,19036,20.1,"9,592 ",0.06
+Goodman Properties,Central,Chesterman,Philly Metro,Retail,1,1.42,1919 W 9th St,Chester,PA,19013,20.1,"10,327 ",0.04
+Goodman Properties,Central,Maverick Main Line,Central,Retail,1,0.96,101 W City Ave,Bala Cynwyd,PA ,19004,24.9,"20,334 ",0.1
+"J. Loew Property Management, Inc.",West,Newtown Shopping Center,Central,Retail,1,12.11,30-60 West Rd,Newtown  ,PA,18940,27.3,"4,625 ",0.3

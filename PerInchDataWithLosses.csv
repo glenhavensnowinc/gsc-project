@@ -1,0 +1,357 @@
+﻿Customer,HQ Region,Property,Property Region,Property Type,Total Acreage,Address,City,State,Zip,Avg Snowfall (15-Year),Cost
+"Allied Retail Properties, Inc.",Philly Metro,Christiana Fashion Center Phase I,Philly Metro,Retail,17.08989899,1100 Fashion Center Blvd,Newark,DE,19702,21.2,4823
+"Allied Retail Properties, Inc.",Philly Metro,Christiana Fashion Center Phase II,Philly Metro,Retail,15.9087236,1100 Fashion Center Blvd,Newark,DE,19702,21.2,4151
+"Allied Retail Properties, Inc.",Philly Metro,Christiana Fashion Center Phase III,Philly Metro,Retail,7.230555556,1100 Fashion Center Blvd,Newark,DE,19702,21.2,2243.5
+"Allied Retail Properties, Inc.",Philly Metro,Christiana Town Center Phase I,Philly Metro,Retail,17.81652893,100 W Main St,Newark,DE,19702,21.2,3129
+"Allied Retail Properties, Inc.",Philly Metro,Christiana Town Center Phase II,Philly Metro,Retail,7.9390955,100 W Main St,Newark,DE,19702,21.2,1400
+"Allied Retail Properties, Inc.",Philly Metro,Concord Gallery,Philly Metro,Retail,4.778168044,3596 Concord Pk,Wilmington,DE,19803,21.2,1603
+"Allied Retail Properties, Inc.",Philly Metro,Concord North,Philly Metro,Retail,9.17587236,4801-4807 Concord Pike,Talleyville,DE,19803,21.2,2590
+"Allied Retail Properties, Inc.",National,Concord North,National,Retail,9.17587236,4801-4807 Concord Pike,Talleyville,DE,19803,21.2,2590
+"Allied Retail Properties, Inc.",Philly Metro,Merchants Square,Philly Metro,Retail,17.19556933,4325 Governor Printz Blvd,Wilmington,DE,19802,21.2,3045
+"Allied Retail Properties, Inc.",Philly Metro,The Village at Elkton,National,Retail,8.635491276,801 E Pulaski Hwy,Elkton,MD,21921,21.2,2464
+Bennett Williams,National,342 W Germantown Pk,Central,Office,0.244811754,342 W Germantown Pk,East Norriton,PA,19403,27.2,178.5
+Cabot Properties Inc.,National,2605 Rancocas Rd,Philly Metro,Industrial,5.393067034,2605 Rancocas Rd,Burlington,NJ,8016,24.5,1323
+Cabot Properties Inc.,Central,2605 Rancocas Rd,Philly Metro ,Industrial,5.393067034,2605 Rancocas Rd,Burlington,NJ,8016,24.5,1305
+Cabot Properties Inc.,National,2609 Rancocas Rd,Philly Metro,Industrial,0.978328742,2609 Rancocas Rd,Burlington,NJ,8016,24.5,308
+Cabot Properties Inc.,Central,2609 Rancocas Rd,Philly Metro ,Industrial,0.978328742,2609 Rancocas Rd,Burlington,NJ,8016,24.5,310
+Cabot Properties Inc.,National,35 East Park Dr,Philly Metro,Industrial,4.638636364,35 East Park Dr,Westampton,NJ,8060,24.5,1218
+Cabot Properties Inc.,Central,35 East Park Dr,Philly Metro ,Industrial,4.638636364,35 East Park Dr,Westampton,NJ,8060,24.5,1200
+Danella Realty & Management Co.,Central,Lakeside Business Park,Philly Metro,Office,6.897176309,1304 Liberty Pl,Sicklerville ,NJ,8081,21.9,1592.5
+Danella Realty & Management Co.,Central,Neshaminy Professional Center,Central,Office,1.145087236,3101 Bristol Rd,Bensalem,PA,19020,24.4,455
+Danella Realty & Management Co.,Central,Woodland Village Shopping Center,Philly Metro,Retail,4.557162534,6000 Woodland Ave,Philadelphia,PA,19142,19.8,1564.5
+Delco Development,Philly Metro,"Grande Center Mall, Delco LLC",National,Retail,8.948668503,3176-3184 Rte 9 S,Rio Grande,NJ,8242,15.4,1673
+Delco Development,Philly Metro,"Grande Village, LLC",National,Retail,2.888337925,3201/3301 Rte 9 S,Rio Grande,NJ,8242,15.4,636
+"Delco Development, LLC",Philly Metro,"Grande Center Mall, Delco LLC",East,Retail,8.948668503,3201-3301 Rte 9 S,Rio Grande,NJ,8242,15.4,1801.8
+"Delco Development, LLC",Philly Metro,"Grande Village, LLC",East,Retail,2.888337925,3176-3184 Rte 9 S,Rio Grande,NJ,8242,15.4,685.3
+"Delco Development, LLC",Philly Metro,"Mercer Property III, LLC",Philly Metro,Retail,1.399219467,1180 State Hwy 33,Hamilton Twp,NJ,8690,25.7,464.8
+"Delco Development, LLC",Philly Metro,"Northeastern Commercial Properties, LLC",Philly Metro,Retail,0.749609734,1240 Hwy 33,Hamilton Twp,NJ,8690,25.7,386.4
+"Delco Development, LLC",Philly Metro,"Willingboro Town Center North Manager, LLC",Philly Metro,Retail,2.885927456,4380-4390 Rte 130 N,Willingboro,NJ,8046,24.4,655.9
+"Delco Development, LLC",Philly Metro,"Willingboro Town Center Sears Manager, LLC ",Philly Metro,Retail,2.142722681,200 Campbell Dr,Willingboro,NJ,8046,24.4,611.1
+"First Industrial Realty Trust, Inc.",National,2021 Woodhaven Rd,Philly Metro,Industrial,1.752571166,2021 Woodhaven Rd,Philadelphia,PA,19116,23.9,465.5
+"First Industrial Realty Trust, Inc.",National,2701 N Market St,West,Industrial,14.30123967,2701 N Market St,Elizabethtown,PA,17022,30.1,2285.5
+"First Industrial Realty Trust, Inc.",National,2771 N Market St,West,Industrial,20.46375115,2771 N Market St,Elizabethtown,PA,17022,30.1,3244.5
+"First Industrial Realty Trust, Inc.",National,2801 Red Lion Rd,Philly Metro,Industrial,2.98241506,2801 Red Lion Rd,Philadelphia,PA,19114,23.9,546
+"First Industrial Realty Trust, Inc.",National,4145 Philadelphia Pk,Philly Metro,Industrial,17.10004591,4145 Philadelphia Pk,Claymont,DE,19703,21.2,3104.5
+"First Industrial Realty Trust, Inc.",National,4145 Philadelphia Pk Drive Lane,Philly Metro,Industrial,0.556336088,4145 Philadelphia Pk,Claymont,DE,19703,21.2,140
+"First Industrial Realty Trust, Inc.",National,445 Rising Sun Rd,Philly Metro,Industrial,5.693755739,445 Rising Sun Rd,Bordentown,NJ,8505,25.3,1351
+"First Industrial Realty Trust, Inc.",National,Common Driveway 2771 & 2701 N Market St,West,Industrial,1.723645546,2771 & 2701 N Market St,Elizabethtown,PA,17022,30.1,224
+Goodman Properties,Central,"3515 WCP, LLC",Philly Metro,Retail,0.655280073,3515 West Chester Pike,Newtown Square,PA ,19073,26.5,339.5
+Goodman Properties,Central,"3515 WCP, LLC",Philly Metro,Retail,0.655280073,3515 West Chester Pike,Newtown Square,PA ,19073,26.5,320
+Goodman Properties,Central,Big Rock Realty Associates,Central,Office,1.21882461,250 Gibraltar Road,Horsham,PA,19044,26.5,168
+Goodman Properties,Central,Big Rock Realty Associates,Central,Office,1.21882461,250 Gibraltar Road,Horsham,PA,19044,26.5,204
+Goodman Properties,Central,Big Rock Realty Associates,Central,Office,1.21882461,250 Gibraltar Road,Horsham,PA,19044,26.5,204
+Goodman Properties,Central,Good Meeting,Central,Office,0.01969697,500 Launfall Road,Plymouth Meeting,PA,19462,27.2,92.4
+Goodman Properties,Central,Good Meeting,Central,Office,0.02,500 Launfall Road,Plymouth Meeting,PA,19462,27.2,185
+Goodman Properties,Central,Good Meeting,Central,Office,0.02,500 Launfall Road,Plymouth Meeting,PA,19462,27.2,185
+Goodman Properties,Central,Goodman Acquisition XVI,Central,Retail,0.2,1 Fitzwatertown Rd,Willow Grove,PA,19090,26.5,185
+Goodman Properties,Central,Trooper Ridge Associates ,Central,Retail,0.26,2732 Ridge Pike,Trooper,PA,19403,27.2,90
+Hilco Redevelopment Partners (HRP),National,Mercer HRP Logistics Park (Lamberton),Philly Metro,Industrial,31.21781451,1365 Lamberton Rd,Hamilton Twp,NJ,8611,25.3,4875
+"J. Loew Property Management, Inc.",West,415-419 Boot Rd,West,Industrial,2.28640955,415-419 Boot Rd,Downingtown,PA,19335,26.6,560
+"J. Loew Property Management, Inc.",West,441 Boot Rd,West,Industrial,3,441 Boot Rd,Downingtown,PA,19335,26.6,616
+"J. Loew Property Management, Inc.",West,461 Boot Rd,West,Industrial,3.3,461 Boot Rd,Downingtown,PA,19335,26.6,717.5
+Jones Lang LaSalle (JLL),Philly Metro,105 Elbow Lane,Philly Metro,Industrial,3.271740129,105 Elbow Lane,Burlington,NJ,8016,24.5,810
+Jones Lang LaSalle (JLL),Philly Metro,105 Elbow Lane,Philly Metro,Industrial,3.271740129,105 Elbow Lane,Burlington,NJ,8016,24.5,810
+Jones Lang LaSalle (JLL),Philly Metro,107 Elbow Lane,Philly Metro,Industrial,6.090358127,107 Elbow Lane,Burlington,NJ,8016,24.5,1140
+Jones Lang LaSalle (JLL),Philly Metro,107 Elbow Lane,Philly Metro,Industrial,6.090358127,107 Elbow Lane,Burlington,NJ,8016,24.5,1140
+Jones Lang LaSalle (JLL),Philly Metro,Park 31A,Central,Industrial,5.891896235,505 Wambold Rd,Souderton ,PA,18964,29,1253
+Jones Lang LaSalle (JLL),Philly Metro,Park 31A ,Central,Industrial,5.891896235,505 Wambold Rd,Souderton ,PA,18964,29,1164
+Jones Lang LaSalle (JLL),Philly Metro,Park 31B,Central,Industrial,4.909067952,515 Wambold Rd,Souderton ,PA,18964,29,1127
+Jones Lang LaSalle (JLL),Philly Metro,Park 31B ,Central,Industrial,4.909067952,515 Wambold Rd,Souderton ,PA,18964,29,1047
+Jones Lang LaSalle (JLL),Philly Metro,Tac-Pal Logistics Center,Philly Metro,Industrial,17.15289256,201 Route 73,Palmyra ,NJ,8065,22,3065
+Jones Lang LaSalle (JLL),Philly Metro,Tac-Pal Logistics Center I,Philly Metro,Industrial,15.11317723,201 Route 73,Palmyra ,NJ,8065,22,2971.5
+Jones Lang LaSalle (JLL),Philly Metro,Tac-Pal Logistics Center II,Philly Metro,Industrial,8.035720845,207 Route 73,Palmyra ,NJ,8065,22,658
+Marcus Theatres,National,Movie Tavern - Trexlertown,North,Retail,3.611616162,6150 Hamilton Blvd,Trexlertown,PA,18106,33.2,1260
+Marcus Theatres,National,Movie Tavern - Trexlertown,North,Retail,3.611616162,6150 Hamilton Blvd,Trexlertown,PA,18106,33.2,1260
+Marcus Theatres,National,Movie Tavern - Trexlertown,North,Retail,3.611616162,6150 Hamilton Blvd,Trexlertown,PA,18106,33.2,1260
+"MCB Property Management, LLC",National,Upland Square,Central,Retail,31.27766299,180 Upland Square Dr,Pottstown,PA,19464,29.2,7000
+"Merion Commercial Realty, Inc.",Philly Metro,1 Horne Drive,Philly Metro,Industrial,0.703833792,1 Horne Drive,Folcroft,PA,19032,20.1,245
+"Merion Commercial Realty, Inc.",Philly Metro,1 Horne Drive,Philly Metro,Industrial,0.703833792,1 Horne Drive,Folcroft,PA,19032,20.1,269.5
+"Merion Commercial Realty, Inc.",Philly Metro,4800 Chichester Ave,Philly Metro,Industrial,1.546487603,4800 Chichester Ave,Aston,PA,19014,20.6,686
+"Merion Commercial Realty, Inc.",Philly Metro,6 Horne Drive,Philly Metro,Industrial,0.653535354,6 Horne Drive,Folcroft,PA,19032,20.1,185.5
+"Merion Commercial Realty, Inc.",Philly Metro,6 Horne Drive,Philly Metro,Industrial,0.46046832,6 Horne Drive,Folcroft,PA,19032,20.1,165
+"Merion Commercial Realty, Inc.",Philly Metro,70 Portland Rd,Central,Industrial,0.791437098,70 Portland Rd,Conshohocken,PA,19428,27.2,336
+"Merion Commercial Realty, Inc.",Philly Metro,Commodore Logistics Center,Philly Metro,Industrial,0.839302112,3000 W 4th St,Chester ,PA,19013,20.1,490
+"Merion Commercial Realty, Inc.",Philly Metro,Commodore Logistics Center,Philly Metro,Industrial,0.839302112,3000 W 4th St,Chester ,PA,19013,20.1,450
+"MRA Realty, Inc.",Central,Quakertown Health at Quakertown Plaza,Central,Medical,0.155716253,99 North West End Blvd,Quakertown,PA,18951,33.6,157.5
+"MRA Realty, Inc.",Central,Quakertown Health at Quakertown Plaza,Central,Medical,0.155716253,99 North West End Blvd,Quakertown,PA,18951,33.6,0
+"NAI Geis Realty Group, Inc.",Philly Metro,Walton Point,Central,Office,2.46184573,482-492 Norristown Road,Blue Bell,PA,19422,27.2,794.5
+"NAI Geis Realty Group, Inc.",Philly Metro,Walton Point,Central,Office,2.46184573,482-492 Norristown Road,Blue Bell,PA,19422,27.2,775
+"Newmark Group, Inc.",Central,Norristown Centre,Central,Retail,12.55578512,1880 Markley St,Norristown,PA,19401,27.2,2850
+Patient First,National,Patient First - Ashbridge,West,Medical,0.030853994,967 E Lancaster Ave,Downingtown,PA,19335,26.6,0
+"Patient First, Corporation",National,Patient First - Ashbridge,West,Medical,0.030853994,967 E Lancaster Ave,Downingtown,PA,19335,26.6,150.5
+"Patient First, Corporation",National,Patient First - Collegeville,Central,Medical,0.502433425,1411 S Collegeville Rd,Collegeville,PA,19426,27.2,378
+"Patient First, Corporation",National,Patient First - Pottstown,Central,Medical,0.482552801,119 Shoemaker Rd,Pottstown,PA,19464,29.2,364
+Provco Group,Philly Metro,12002 Roosevelt Blvd,Philly Metro,Retail,3.273278237,12002 Roosevelt Blvd,Philadelphia,PA,19116,23.9,889
+Provco Group,Philly Metro,12002 Roosevelt Blvd,Philly Metro,Retail,3.273278237,12002 Roosevelt Blvd,Philadelphia,PA,19116,23.9,825.5
+Provco Group,Philly Metro,12002 Roosevelt Blvd Drive Lane,Philly Metro,Retail,1.062557392,12002 Roosevelt Blvd,Philadelphia,PA,19116,23.9,252
+Provco Group,Philly Metro,12002 Roosevelt Blvd Drive Lane,Philly Metro,Retail,1.062557392,12002 Roosevelt Blvd,Philadelphia,PA,19116,23.9,234
+Provco Group,Philly Metro,3622 Street Road,Central,Retail,1.532644628,3622 Street Road,Bensalem,PA,19020,24.5,287
+Provco Group,Philly Metro,3622 Street Road,Central,Retail,1.532644628,3622 Street Road,Bensalem,PA,19020,24.5,285
+Provco Group,Philly Metro,474-476 Lyceum,Philly Metro,Residential,0.04389348,474-476 Lyceum Ave,Philadelphia,PA,19128,24.5,70
+Provco Group,Philly Metro,474-476 Lyceum Ave,Philly Metro,Residential,0.04389348,474-476 Lyceum Ave,Philadelphia,PA,19128,24.5,70
+Provco Group,Philly Metro,478 Conarroe,Philly Metro,Residential,0.382506887,478 Conarroe St,Philadelphia,PA,19128,24.5,101.5
+Provco Group,Philly Metro,478 Conarroe Street,Philly Metro,Residential,0.382506887,478 Conarroe St,Philadelphia,PA,19128,24.5,101.5
+Provco Group,Philly Metro,509 Chester Pike,Philly Metro,Retail,0.065518825,509 Chester Pike,Prospect Park,PA,19076,20.1,84
+Provco Group,Philly Metro,509 Chester Pike,Philly Metro,Retail,0.065518825,509 Chester Pike,Prospect Park,PA,19076,20.1,100
+Provco Group,Philly Metro,Pinegood Trooper,Central,Retail,0.789439853,2520 W Main St,Norristown,PA ,19403,27.2,225
+Provco Group,Philly Metro,Pinegood Trooper LP,Central,Retail,0.789439853,2520 W Main St,Norristown,PA ,19403,27.2,294
+Provco Group,Philly Metro,Switchback 1,Philly Metro,Retail,0.802662994,6024 Ridge Ave,Philadelphia,PA,19128,24.5,262.5
+Provco Group,Philly Metro,Switchback 1,Philly Metro,Retail,0.802662994,6024 Ridge Ave,Philadelphia,PA,19128,24.5,262.5
+Provco Group,Philly Metro,Switchback 3,Philly Metro,Retail,0.951905418,6701 Ridge Ave,Philadelphia,PA,19128,24.5,392
+Provco Group,Philly Metro,Switchback 3,Philly Metro,Retail,0.951905418,6701 Ridge Ave,Philadelphia,PA,19128,24.5,392
+Provco Group,Philly Metro,Top Golf Bike Path,Central,Retail,0.128168044,588 North Gulph Road,King of Prussia,PA,19406,27.2,150.5
+Provco Group,Philly Metro,Top Golf Bike Path,Central,Retail,0.128168044,588 North Gulph Road,King of Prussia,PA,19406,27.2,150.5
+"R. J. Waters & Associates, Inc.",West,Rockland Plaza,West,Retail,3.917056933,1100 Rockland Street,Reading,PA,19604,30.1,1155
+"R. J. Waters & Associates, Inc.",West,Rockland Plaza,West,Retail,3.917056933,1100 Rockland Street,Reading,PA,19604,30.1,1155
+"R. J. Waters & Associates, Inc.",West,Rockland Plaza,West,Retail,3.917056933,1100 Rockland Street,Reading,PA,19604,30.1,1155
+RealMarq Corporation,Philly Metro,2803-2809 Ridge Pike,Central,Retail,1.611983471,2803-2809 Ridge Pike,Trooper,PA,19403,27.2,784
+RealMarq Corporation,Philly Metro,2803-2809 Ridge Pike,Central,Retail,1.611983471,2803-2809 Ridge Pike,Trooper,PA,19403,27.2,728
+"Retail Sites, LLC",Philly Metro,Covered Bridge Marketplace,West,Retail,10.2724977,2385-2405 Covered Bridge Dr,East Lampeter,PA ,17602,30.1,2460.5
+"Retail Sites, LLC",Philly Metro,The Shoppes at Brookhaven,Philly Metro,Retail,12.09988522,4800 Edgmont Avenue,Brookhaven,PA,19015,20.1,2569
+"Retail Sites, LLC",Philly Metro,The Shoppes at Brookhaven ,Philly Metro,Retail,12.09988522,4800 Edgmont Avenue,Brookhaven,PA,19015,20.1,2585
+"Shelbourne Global Solutions, LLC",National,University Office Plaza,Philly Metro,Office,6.609504132,"256, 258, 260, 261,262, 263 Chapman Rd",Newark,DE,19702,21.2,1655.5
+"SJS Realty Management, Inc.",Philly Metro,Tilton Times Plaza,East,Retail,3.331955923,6814 Tilton Rd,Egg Harbor Twp,NJ,8234,19.4,924
+"SJS Realty Management, Inc.",Philly Metro,Tilton Times Plaza,East,Retail,3.331955923,6814 Tilton Rd,Egg Harbor Twp,NJ,8234,19.4,924
+Stoltz Real Estate Partners,Central,211 Executive Drive,Philly Metro,Industrial,4.084481175,211 Executive Drive,Newark,DE,19702,21.2,941.5
+Stoltz Real Estate Partners,Central,231 Executive Drive,Philly Metro,Industrial,4.019811754,231 Executive Drive,Newark,DE,19702,21.2,924
+The Cotswold Group,National,Aramingo Village,Philly Metro,Retail,4.68,Aramingo & Castor Ave,Philadelphia,PA,19134,22,1417.05
+The Cotswold Group,National,Hunting Park Plaza,Philly Metro,Retail,9.1,700 E Hunting Park Ave,Philadelphia,PA,19124,22,1772.15
+The Cotswold Group,National,Roosevelt Plaza Shopping Center,Philly Metro,Retail,5.68,6501-6595 Roosevelt Blvd,Philadelphia,PA,19149,22,1457.25
+The Goldenberg Group,Central,Columbus Commons,Philly Metro,Retail,12.05355831,2100 S Columbus Blvd,Philadelphia,PA,19148,19.8,1511.25
+The Goldenberg Group,Central,Columbus North,Philly Metro,Retail,3.636065197,1950 S Columbus Blvd,Philadelphia,PA,19148,19.8,513.75
+The Goldenberg Group,Central,ParkWest Town Center,Philly Metro,Retail,10.35456841,1575 N 52nd St,Philadelphia,PA,19131,24.5,1711.5
+The Goldenberg Group,Central,Snyder Plaza,Philly Metro,Retail,12.73110652,3 Snyder Avenue,Philadelphia,PA,19148,19.8,1473.75
+The Goldenberg Group,Central,The Court at Deptford II,Philly Metro,Retail,6.579981635,1555 Almonesson Rd,Deptford,NJ,8096,21.9,1236
+Triumph Consulting Services,Philly Metro,805 N Bethlehem Pk,Central,Office,0.792171717,805 N Bethlehem Pk,Ambler ,PA,19002,26.5,255.5
+Triumph Consulting Services,Philly Metro,809 N Bethlehem Pk,Central,Office,1.039003673,809 N Bethlehem Pk,Ambler ,PA,19002,26.5,332.5
+"Velocity Venture Partners, LLC",Central,10081 Sandmeyer Lane,Philly Metro,Industrial,1.696694215,10081 Sandmeyer Lane,Philadelphia,PA,19116,23.9,365
+"Velocity Venture Partners, LLC",Central,1160 Easton Road,Central,Industrial,1.60828742,1160 Easton Rd,Horsham,PA,19044,26.5,265
+"Velocity Venture Partners, LLC",Central,1208 Columbus Road,Philly Metro,Industrial,1.983402204,1208 Columbus Rd,Burlington,NJ,8016,24.5,720
+"Velocity Venture Partners, LLC",Central,2301 Haddonfield Road,Philly Metro,Industrial,1.132621671,2301 Haddonfield Rd,Pennsauken,NJ,8110,22,270
+"Velocity Venture Partners, LLC",Central,2750 Morris Road,Central,Industrial,13.90968779,2750 Morris Rd,Lansdale,PA,19446,29,3003
+"Velocity Venture Partners, LLC",Central,3701 Welsh Road,Central,Office,1.665679522,3701 Welsh Road,Willow Grove,PA,19090,26.5,385
+"Velocity Venture Partners, LLC",Central,410-450 Andbro Drive,Philly Metro,Industrial,3.111019284,410-450 Andbro Drive,Pitman,NJ,8071,22.2,1135
+"Velocity Venture Partners, LLC",Central,443 Commerce Lane,Philly Metro,Office,0.345959596,443 Commerce Ln,West Berlin,NJ,8091,21.9,150
+"Velocity Venture Partners, LLC",Central,533 Davisville Road,Central,Retail,0.8,533 Davisville Rd,Willow Grove,PA,19090,26.5,225
+"Velocity Venture Partners, LLC",Central,702 Electronic Drive,Central,Industrial,2.1,702 Electronic Dr,Horsham,PA,19044,26.5,399
+"Velocity Venture Partners, LLC",Central,900 Business Center Dr,Central,Office,1.9,900 Business Center Drive,Horsham,PA,19044,26.5,392
+"Velocity Venture Partners, LLC",Central,9000 River Road (VVP),Philly Metro,Industrial,7.1,9000 River Rd,Pennsauken,NJ,8110,22,2450
+"Velocity Venture Partners, LLC",Central,9000 River Road (Western),Philly Metro,Industrial,2.7,9000 River Rd,Pennsauken,NJ,8110,22,610
+"Velocity Venture Partners, LLC",Central,9411 North Crescent Blvd,Philly Metro,Retail,0.9,9411 North Crescent Blvd,Pennsauken,NJ,8110,22,430
+"Velocity Venture Partners, LLC",Central,Bethel Portfolio Pennsauken,Philly Metro,Industrial,2.8,841-965 Bethel Road,Pennsauken,NJ,8110,22,1035
+"Velocity Venture Partners, LLC",Central,Habitat ReStore,Philly Metro,Industrial,0.7,6955 Central Hwy,Pennsauken,NJ,8109,22,215
+"Velocity Venture Partners, LLC",Central,Medford Industrial Park,Philly Metro,Industrial,2.2,370 Miller Rd,Medford,NJ,8055,24.6,820
+"Velocity Venture Partners, LLC",Central,Pennsauken Logistics Center,Philly Metro,Industrial,5.8,8600 River Rd,Pennsauken,NJ,8110,22,1414.8
+"Velocity Venture Partners, LLC",Central,Rockhill ,Philly Metro,Retail,3.7,16-22 Rockhill Rd & Rte 70,Cherry Hill,NJ,8003,24.6,1010
+"Velocity Venture Partners, LLC",Central,Rosenberger,Philly Metro,Industrial,0.6,6970 Central Hwy,Pennsauken,NJ,8109,22,215
+"Velocity Venture Partners, LLC",Central,Stow Road Corporate Park,Philly Metro,Office,7,8-14 Stow Road,Marlton,NJ,8053,24.6,1710
+Wissahickon Valley Public Library,Central,Wissahickon Valley Public Library (Blue Bell),Central,Retail,0.862235996,650 Skippack Pike,Blue Bell,PA,19422,27.2,252
+Wolf Commercial Real Estate Property Management LLC (WCRE),Philly Metro,1945 Route 70,Philly Metro,Medical,1.360766758,1945 Route 70,Cherry Hill,NJ,8003,24.6,269.5
+Wolf Commercial Real Estate Property Management LLC (WCRE),Philly Metro,1949 Route 70,Philly Metro,Medical,0.679912764,1949 Route 70,Cherry Hill,NJ,8003,24.6,185.5
+Wolf Commercial Real Estate Property Management LLC (WCRE),Philly Metro,2201 Route 38,Philly Metro,Medical,2.176193756,2201 Route 38,Cherry Hill,NJ,8002,22,494
+Wolf Commercial Real Estate Property Management LLC (WCRE),Philly Metro,Spring House Plaza,Central,Retail,0.663820018,901 N Bethlehem Pk,Spring House ,PA,19477,29,297.5
+"Allied Retail Properties, Inc.",National,Concord Gallery,National,Retail,4.778168044,3596-3662 Concord Pike,Talleyville,DE,19803,21.2,1663.2
+"Allied Retail Properties, Inc.",National,Merchant's Square,National,Retail,18.78321855,4301-4441 Governor Printz Blvd,Wilmington ,DE,19809,21.2,2969.12
+"Allied Retail Properties, Inc.",National,Village at Elkton,National,Retail,8.635491276,801 E Pulaski Hwy,Elkton,MD,21921,21.2,2353.12
+Anchor Health Properties,Philly Metro,Fern Hill Medical Campus,West,Medical,7.758746556,915 Old Fern Hill Rd,West Chester,PA,19380,29.3,1928.08
+ARD Property Management (Abrams Realty & Development LLC),Central,2631 MacArthur Rd,North,Retail,22.76179982,2631 MacArthur Rd,Whitehall,PA,18052,33.1,4213.44
+ARD Property Management (Abrams Realty & Development LLC),Central,Lower Southampton Village,Central,Retail,6.603833792,100-210 E Street Rd,Feasterville,PA,19053,24.5,1318.24
+ARD Property Management (Abrams Realty & Development LLC),Central,MacArthur Towne Centre,North,Retail,18.12385216,2524-2590 MacArthur Rd,Whitehall,PA,18052,33.1,3361.512
+ARD Property Management (Abrams Realty & Development LLC),Central,Park Place Plaza,East,Retail,8.202387511,20 W Park Ave,Vineland,NJ,8360,20.2,1330.56
+ARD Property Management (Abrams Realty & Development LLC),Central,Pennsbury Plaza,Central,Retail,5.583677686,229 Plaza Blvd,Morrisville,PA,19067,25.3,1293.6
+ARD Property Management (Abrams Realty & Development LLC),Central,The Court at Hamilton Station,Philly Metro,Retail,11.73370064,3100 Quakerbridge Rd,Hamilton Twp,NJ,8619,25.3,2217.6
+ARD Property Management (Abrams Realty & Development LLC),Central,The Court at Harleysville,Central,Retail,1.866046832,265 Harleysville Pk,Harleysville,PA,19438,29,535.92
+ARD Property Management (Abrams Realty & Development LLC),Central,The Court Cottman,Philly Metro,Retail,10.01430211,2201 Cottman Ave,Philadelphia,PA,19149,22,2969.12
+ARD Property Management (Abrams Realty & Development LLC),Central,Trainer's Corner,Central,Retail,12.03719008,120-262 N West End Blvd,Quakertown,PA,18951,33.6,2088.856
+ARD Property Management (Abrams Realty & Development LLC),Central,Trainer's Station,Central,Retail,5.318112948,10-90 N West End Blvd,Quakertown,PA,18951,33.6,1010.856
+ARD Property Management (Abrams Realty & Development LLC),Central,Whiteland Towne Center,West,Retail,22.54279155,111-229 W Lincoln Hwy,Exton,PA,19341,26.6,4319.392
+Breslin Realty Development Corp. ,National,Whitman Plaza,Philly Metro,Retail,15.54003673,330 W Oregon Ave,Philadelphia,PA,19148,19.8,2430.12
+Brookfield Properties Retail Group,National,Neshaminy Mall,Central,Retail,52.19,707 Neshaminy Mall,Bensalem,PA,19020,24.5,
+Cabot Properties Inc.,Central,1 Gateway Blvd,Philly Metro,Industrial,4.3,1 Gateway Blvd,Pedricktown,NJ,8067,21.2,850.08
+Cabot Properties Inc.,Central,103 Central Ave,Philly Metro,Industrial,2.09,103 Central Ave,Mount Laurel,NJ,8054,24.6,505.12
+Cabot Properties Inc.,Central,1100 Mill Rd,North,Industrial,2.97,1100 Mill Rd,Vineland,NJ,8360,20.2,606.76
+Cabot Properties Inc.,National,141 W Manor Way,Philly Metro,Industrial,10.84614325,141 W Manor Way,Robbinsville,NJ,8691,25.3,1881.88
+Cabot Properties Inc.,Central,1510 Gehman Rd,Central,Industrial,4.54,1510 Gehman Rd,Harleysville,PA,19438,29,1432.2
+Cabot Properties Inc.,National,195 Rte 9 S,East,Office,3.42194674,195 Rte 9 S,Manalapan,NJ,7726,28.3,831.6
+Cabot Properties Inc.,Central,1950 River Rd,Philly Metro,Industrial,10.41,1950 River Rd,Burlington,NJ,8016,24.5,1463.616
+Cabot Properties Inc.,National,2 Industrial Way West,East,Office,2.471028466,2 Industrial Way West,Eatontown,NJ,7724,28.8,600.6
+Cabot Properties Inc.,National,201 Elizabeth St,Philly Metro,Industrial,7.697520661,201 Elizabeth St,Bordentown,NJ,8505,25.3,1333.64
+Cabot Properties Inc.,Central,3254 North Mill Rd,National,Industrial,5.03,3254 North Mill Rd,Vineland,NJ,8360,20.2,1201.2
+Cabot Properties Inc.,Central,550 Glen Ave,Philly Metro,Industrial,1.93,550 Glen Ave,Moorestown,NJ,8057,24.6,431.2
+Cabot Properties Inc.,Central,600 Glen Court,Philly Metro,Industrial,1.66,600 Glen Court,Moorestown,NJ,8057,24.6,295.68
+Cabot Properties Inc.,Central,6670 Grant Way,North,Industrial,1.19,6670 Grant Way,Allentown,PA,18106,33.1,406.56
+Cabot Properties Inc.,Central,6690 Grant Way,North,Industrial,1.83,6690 Grant Way,Allentown,PA,18106,33.1,606.76
+Cabot Properties Inc.,Central,7072 Snowdrift Rd,North,Industrial,1.25,7072 Snowdrift Rd,Allentown,PA,18106,33.1,406.56
+Cabot Properties Inc.,Central,7132 Daniels Dr,North,Industrial,4.65,7132 Daniels Dr,Allentown,PA,18106,33.1,831.6
+Cabot Properties Inc.,Central,800 Highland Dr,Philly Metro,Industrial,2.63,800 Highland Dr,Westampton,NJ,8060,24.5,603.68
+Cabot Properties Inc.,Central,823 East Gate Dr,Philly Metro,Industrial,4.52,823 East Gate Dr,Mount Laurel,NJ,8054,24.6,603.68
+CBRE,Philly Metro,Overlook at King of Prussia,Central,Retail,17.13,301 Goddard Blvd,King of Prussia,PA,19406,27.2,3600.52
+CBRE,Philly Metro,S&S Montgomeryville Giant,Central,Retail,1.56,741 Bethlehem Pike,Montgomeryville,PA,18936,29,1546.16
+Cornerstone Realty,National,1000 Armand Hammer Blvd,Central,Industrial,13.25548669,1000 Armand Hammer Blvd,Pottstown,PA,19464,29.2,1737.12
+Delco Development,Philly Metro,"Evesboro Center, LLC",Philly Metro,Retail,2.081841139,320 Evesboro Medford Rd,Marlton,NJ,8053,24.6,751.52
+Delco Development,Philly Metro,"Gibbsboro Center, LLC",Philly Metro,Office,1.20741506,59-63 N Lakeview Dr,Gibbsboro,NJ,8026,21.9,462
+Delco Development,Philly Metro,"Jackson Center, LLC",Philly Metro,Retail,0.87107438,5 Jackson Rd,Medford,NJ,8055,24.6,406.56
+Delco Development,Philly Metro,Mercer III,Philly Metro,Retail,2.721602388,1180 State Hwy 33,Hamilton Twp,NJ,8690,25.3,665.28
+Delco Development,Philly Metro,"Northeastern Commercial, LLC",Philly Metro,Retail,2.400642792,1240 Hwy 33,Hamilton,NJ,8690,25.3,659.12
+Delco Development,Philly Metro,"Springfield Development, Inc.",Philly Metro,Retail,0.456083563,2670 Rte 206,Mount Holly,NJ,8060,24.5,271.04
+Delco Development,Philly Metro,Willingboro Town Center North,Philly Metro,Retail,2.890725436,4380-4390 Rte 130 N,Willingboro,NJ,8046,24.5,751.52
+Delco Development,Philly Metro,"Willingboro Town Center Sears, LLC",Philly Metro,Retail,2.137121212,200 Campbell Dr,Willingboro,NJ,8046,24.5,837.76
+"Delco Development, LLC",Philly Metro,"Evesboro Center, LLC",Philly Metro,Retail,2.081841139,320 Evesboro Medford Rd,Marlton,NJ,8053,24.6,527.296
+"Delco Development, LLC",Philly Metro,"Gibbsboro Center, LLC",Philly Metro,Office,1.20741506,59-63 N Lakeview Dr,Gibbsboro,NJ,8026,22.2,418.88
+"Delco Development, LLC",Philly Metro,"Jackson Center, LLC",Philly Metro,Retail,0.87107438,5 Jackson Rd,Medford,NJ,8055,24.6,314.16
+"Delco Development, LLC",Philly Metro,"Springfield Development, Inc.",Philly Metro,Retail,0.456083563,2670 Rte 206,Mount Holly,NJ,8060,24.4,271.04
+Edgewood Properties,Philly Metro,Garden State Park,Philly Metro,Retail,69.13034894,903 Haddonfield Rd,Cherry Hill,NJ,8002,22,19379.36
+Edgewood Properties,Philly Metro,Market Place at GSP,Philly Metro,Retail,29.24,921 Haddonfield Rd,Cherry Hill,NJ,8002,22,7687.68
+Emory Hill Property Management,Central,1104 Route 130 N,Philly Metro,Medical,0.975344353,1104 Route 130 N,Cinnaminson,NJ,8077,22,431.2
+Emory Hill Property Management,Central,3&4 Killdeer Court,Philly Metro,Industrial,3.292033976,3&4 Killdeer Court,Swedesboro,NJ,8085,20.1,1004.08
+Emory Hill Property Management,Central,3000 Lincoln Drive E,Philly Metro,Office,2.5,3000 Lincoln Drive E,Burlington,NJ,8053,24.6,862.4
+Emory Hill Property Management,Central,318/320 Village Center Drive,Philly Metro,Retail,0.994857668,318/320 Village Center Drive,Swedesboro,NJ,8085,20.1,431.2
+Emory Hill Property Management,Central,525 Beckett Road,Philly Metro,Retail,1.919100092,525 Beckett Road,Logan Township,NJ,8085,20.1,714.56
+Emory Hill Property Management,Central,545 Beckett Road,Philly Metro,Retail,1.472268136,545 Beckett Road,Logan Township,NJ,8085,20.1,572.88
+Emory Hill Property Management,Central,553 Becket Road,Philly Metro,Office,3.253305785,553 Becket Road,Logan Township,NJ,8085,20.1,1004.08
+Emory Hill Property Management,Central,9000 Commerce Pkwy,Philly Metro,Industrial,2.131037649,9000 Commerce Pkwy,Marlton,NJ,8054,24.6,714.56
+"First Industrial Realty Trust, Inc.",National,12 Worlds Fair Dr,National,Industrial,2.323737374,12 Worlds Fair Dr,Somerset,NJ,8873,28.3,511.28
+"First Industrial Realty Trust, Inc.",National,14 Worlds Fair Dr,National,Industrial,2.270408632,14 Worlds Fair Dr,Somerset,NJ,8873,28.3,502.04
+"First Industrial Realty Trust, Inc.",National,1960 Weaversville Rd,North,Industrial,3.108861341,1960 Weaversville Rd,Allentown,PA,18109,33.1,551.32
+"First Industrial Realty Trust, Inc.",National,20 Worlds Fair Dr,National,Industrial,2.021235078,20 Worlds Fair Dr,Somerset,NJ,8873,28.3,446.6
+"First Industrial Realty Trust, Inc.",National,200 Cascade Dr Bldg 1,North,Industrial,3.020821855,200 Cascade Dr Bldg 1,Allentown,PA,18109,33.1,431.2
+"First Industrial Realty Trust, Inc.",National,200 Cascade Dr Bldg 2,North,Industrial,10.97786961,200 Cascade Dr Bldg 2,Allentown,PA,18109,33.1,1694
+"First Industrial Realty Trust, Inc.",National,22 Worlds Fair Dr,National,Industrial,1.596464646,22 Worlds Fair Dr,Somerset,NJ,8873,28.3,351.12
+"First Industrial Realty Trust, Inc.",National,24 Worlds Fair Dr,National,Industrial,1.508953168,24 Worlds Fair Dr,Somerset,NJ,8873,28.3,332.64
+"First Industrial Realty Trust, Inc.",National,26 Worlds Fair Dr,National,Industrial,1.550849403,26 Worlds Fair Dr,Somerset,NJ,8873,28.3,341.88
+"First Industrial Realty Trust, Inc.",National,301 Bordentown Hedding Rd,Philly Metro,Industrial,5.193572084,301 Bordentown Hedding Rd,Bordentown,NJ,8505,25.3,1164.24
+"First Industrial Realty Trust, Inc.",National,302 Bordentown Hedding Rd,Philly Metro,Industrial,3.341689624,302 Bordentown Hedding Rd,Bordentown,NJ,8505,25.3,748.44
+"First Industrial Realty Trust, Inc.",National,304 Bordentown Hedding Rd,Philly Metro,Industrial,2.669100092,304 Bordentown Hedding Rd,Bordentown,NJ,8505,25.3,597.52
+"First Industrial Realty Trust, Inc.",National,309 Pierce St,National,Industrial,2.597038567,309 Pierce St,Somerset,NJ,8873,28.3,745.36
+"First Industrial Realty Trust, Inc.",National,3895 Eastgate Blvd Bldg A,North,Industrial,4.486616162,3895 Eastgate Blvd Bldg A,Easton,PA,18045,33.1,606.9756
+"First Industrial Realty Trust, Inc.",National,3895 Eastgate Blvd Bldg B,North,Industrial,6.599586777,3895 Eastgate Blvd Bldg B,Easton,PA,18045,33.1,896.28
+"First Industrial Realty Trust, Inc.",National,400 Cedar Ln,Philly Metro,Industrial,12.92343893,400 Cedar Ln,Florence,NJ,8518,24.5,2448.6
+"First Industrial Realty Trust, Inc.",National,Common Driveway 200 Cascade Dr & 1960 Weaversville Rd,North,Industrial,2.052226814,200 Cascade Dr & 1960 Weaversville Rd,Allentown,PA,18109,33.1,237.16
+"First Industrial Realty Trust, Inc.",National,Sayreville Business Center,National,Industrial,5.322038567,2400 & 2500 Main St Extension,Sayreville,NJ,8872,28.3,1256.64
+"First Industrial Realty Trust, Inc.",National,Shared Sidewalk First 33 Association Eastgate Blvd,North,Industrial,0.063636364,First 33 Association Eastgate Blvd,Easton,PA,18045,33.1,173.5874157
+"Fusco Management, Inc.",Philly Metro,1300 Marrows Rd,Philly Metro,Industrial,3.103397612,1300 Marrows Rd,Newark,DE,19711,21.2,1004.08
+"Fusco Management, Inc.",Philly Metro,850 Library Ave,Philly Metro,Office,1.166988062,850 Library Ave,Newark,DE,19711,21.2,619.08
+"Fusco Management, Inc.",Philly Metro,Harmony Plaza,Philly Metro,Retail,4.211685032,4102-4160 Ogletown Stanton Rd,Newark,DE,19713,21.2,2753.52
+"Fusco Management, Inc.",Philly Metro,Pencader Plaza,Philly Metro,Retail,10.96503673,100-280 Pencader Plaza,Newark,DE,19713,21.2,3809.96
+"Fusco Management, Inc.",Philly Metro,The Grove,Philly Metro,Retail,21.30208907,College Square & Grove Ln,Newark,DE,19711,21.2,6788.32
+Glazer Properties,National,Allentown Towne Center,North,Retail,10.93537649,4701-4713 W Tilghman St,Allentown,PA,18104,33.2,2149.84
+Glazer Properties,National,Lancaster Towne Center,West,Retail,9.590174472,1842-1890 Fruitville Pk,Lancaster,PA,17601,30.1,1968.12
+Glazer Properties,National,Shops at City Line,Philly Metro,Retail,1.425298439,4500-4520 City Ave,Philadelphia,PA,19131,24.5,628.32
+Greek Real Estate Partners,National,1900 River Road,Philly Metro,Industrial,40.51882461,1900 River Road,Burlington,NJ,8016,24.5,7921.76
+Greek Real Estate Partners,National,Bristol I.P. -  20 Runway Road - Lot,Central,Industrial,2.422176309,20 Runway Road ,Levittown,PA,19057,24.5,505.12
+Greek Real Estate Partners,National,Bristol I.P. -  30 Runway Road,Central,Industrial,3.86140955,30 Runway Road,Levittown,PA,19057,24.5,1010.24
+Greek Real Estate Partners,National,Bristol I.P. - 10 Runway Road,Central,Industrial,2.597337006,10 Runway Road,Levittown,PA,19057,24.5,757.68
+Greek Real Estate Partners,National,Bristol I.P. - 11 & 9 Runway Road,Central,Industrial,2.992011019,11 & 9 Runway Road,Levittown,PA,19057,24.5,757.68
+Greek Real Estate Partners,National,Bristol I.P. - 32 Runway Road,Central,Industrial,2.634481175,32 Runway Road,Levittown,PA,19057,24.5,757.68
+Greek Real Estate Partners,National,Bristol I.P. - 33 Runway Road,Central,Industrial,7.064118457,33 Runway Road,Levittown,PA,19057,24.5,1730.96
+Greek Real Estate Partners,National,Bristol I.P. - 37 Runway Road,Central,Industrial,4.635078053,37 Runway Road,Levittown,PA,19057,24.5,1262.8
+Greek Real Estate Partners,National,Bristol I.P. - 41 & 43 Runway Road,Central,Industrial,3.522359963,41 & 43 Runway Road,Levittown,PA,19057,24.5,1010.24
+Greek Real Estate Partners,National,Bristol I.P. - 42 Runway Road,Central,Industrial,12.63595041,42 Runway Road,Levittown,PA,19057,24.5,2396.24
+Greek Real Estate Partners,National,Bristol I.P. - 45 Runway Road,Central,Industrial,4.145477502,45 Runway Road,Levittown,PA,19057,24.5,1010.24
+Greek Real Estate Partners,National,Bristol I.P. - 47 Runway Road,Central,Industrial,3.217630854,47 Runway Road,Levittown,PA,19057,24.5,757.68
+Greek Real Estate Partners,National,Bristol I.P. - Common Roadway,Central,Industrial,11.35149219,43A Runway Road,Levittown,PA,19057,24.5,2038.96
+Greek Real Estate Partners,National,Burlington I.P. - 1600 River Rd,Philly Metro,Industrial,11.37144169,1600 River Rd,Burlington,NJ,8016,24.5,2186.8
+Greek Real Estate Partners,National,Burlington I.P. - 1620 River Rd,Philly Metro,Industrial,8.834527089,1620 River Rd,Burlington,NJ,8016,24.5,1804.88
+Greek Real Estate Partners,National,Burlington I.P. - 1640 River Rd,Philly Metro,Industrial,4.211937557,1640 River Rd,Burlington,NJ,8016,24.5,837.76
+Greek Real Estate Partners,National,Burlington I.P. - 1651 River Rd,Philly Metro,Industrial,4.297704316,1651 River Rd,Burlington,NJ,8016,24.5,837.76
+Greek Real Estate Partners,National,Burlington I.P. - Common Roadway,Philly Metro,Industrial,2.073232323,1600-1651 River Rd,Burlington,NJ,8016,24.5,320.32
+Greek Real Estate Partners,National,Logan North - Building A,Philly Metro,Industrial,3.976262626,100 Crossroads Blvd,Logan Township,NJ,8014,20.1,1687.84
+Greek Real Estate Partners,National,Logan North - Building B,Philly Metro,Industrial,5.012557392,301 Crossroads Blvd,Logan Township,NJ,8014,20.1,1925
+Greek Real Estate Partners,National,Logan North - Building C/D ,Philly Metro,Industrial,9.068135904,501 Crossroads Blvd,Logan Township,NJ,8014,20.1,3080
+Greek Real Estate Partners,National,Logan North - Building F,Philly Metro,Industrial,8.027961433,701 Crossroads Blvd,Logan Township,NJ,8014,20.1,2695
+Greek Real Estate Partners,National,Logan North - Common Roadway,Philly Metro,Industrial,10.40291552,Crossroads Blvd ,Logan Township,NJ,8014,20.1,1817.2
+Greek Real Estate Partners,National,Logan North - Lot G,Philly Metro,Industrial,6.561960514,801 Crossroads Blvd,Logan Township,NJ,8014,20.1,2088.24
+Grundy Commons LLC,Central,Grundy Commons,Central,Retail,1.836386593,925 Canal St,Bristol,PA,19007,24.5,794.64
+"Herbert Kunstadt Associates, PC",National,The Plaza at Deptford,Philly Metro,Retail,14.52118916,1450 Clements Bridge Rd,Woodbury,NJ,8096,21.9,2122.12
+"Inland Real Estate Group of Companies, Inc.",National,Lower Makefield Shopping Center,Central,Retail,4.77,668-704 Stony Hill Rd,Yardley,PA,19067,25.3,1617
+Jones Lang LaSalle (JLL),Philly Metro,100 First Ave,National,Industrial,11.0639348,100 First Ave,Gouldsboro,PA,18424,33.1,1724.8
+Jones Lang LaSalle (JLL),Philly Metro,100/120/130 Concord Road,Philly Metro,Industrial,7.911065197,100/120/130 Concord Road,Aston,PA,19014,20.1,1158.08
+Jones Lang LaSalle (JLL),Philly Metro,105 Elbow Lane,Philly Metro,Industrial,3.271740129,105 Elbow Lane,Burlington,NJ,8016,24.5,714.56
+Jones Lang LaSalle (JLL),Philly Metro,107 Elbow Lane,Philly Metro,Industrial,6.090358127,107 Elbow Lane,Burlington,NJ,8016,24.5,1004.08
+Jones Lang LaSalle (JLL),Philly Metro,2000 Kubach Road,Philly Metro,Industrial,1.63,2000 Kubach Road,Philadelphia,PA,19116,23.9,406.56
+Jones Lang LaSalle (JLL),Philly Metro,2100 Center Square Road,Philly Metro,Industrial,7.9,2100 Center Square Road,Swedesboro,NJ,8085,20.1,2156
+Jones Lang LaSalle (JLL),Philly Metro,2100 Center Square Road,Philly Metro,Industrial,7.9,2100 Center Square Road,Swedesboro,NJ,8085,20.1,1786.4
+Jones Lang LaSalle (JLL),Philly Metro,300 Parkview Road,National,Industrial,5.78328742,300 Parkview Road,Hazle Twp,PA,18202,33.1,1047.2
+Jones Lang LaSalle (JLL),Philly Metro,301 Grove Road,Philly Metro,Industrial,4.322727273,301 Grove Road,West Deptford,NJ,8086,19.8,911.68
+Jones Lang LaSalle (JLL),Philly Metro,3600 Progress Dr,Central,Industrial,7.341942149,3600 Progress Dr,Bensalem,PA,19020,24.4,2003.848
+Jones Lang LaSalle (JLL),Philly Metro,3600 Progress Drive,Central,Industrial,7.341942149,3600 Progress Drive,Bensalem,PA,19020,24.5,2199.12
+Jones Lang LaSalle (JLL),Philly Metro,3600 Progress Drive,Central,Industrial,7.341942149,3600 Progress Drive,Bensalem,PA,19020,24.5,2618
+Jones Lang LaSalle (JLL),Philly Metro,3800 Marshall Lane,Central,Industrial,5.565197429,3800 Marshall Lane,Bensalem,PA,19020,24.5,1355.2
+Jones Lang LaSalle (JLL),Philly Metro,3800 Marshall Lane,Central,Industrial,5.565197429,3800 Marshall Lane,Bensalem,PA,19020,24.5,1570.8
+Jones Lang LaSalle (JLL),Philly Metro,3800 Marshall Ln,Central,Industrial,5.565197429,3800 Marshall Ln,Bensalem,PA,19020,24.4,1289.288
+Jones Lang LaSalle (JLL),Philly Metro,9801 Bluegrass Road,Philly Metro,Industrial,8.567607897,9801 Bluegrass Road,Philadelphia,PA,19114,23.9,1823.36
+Jones Lang LaSalle (JLL),Philly Metro,Core5 Logistics Commerce Center ,North,Industrial,19.55922865,8032 Route 138,Bernville,PA,19506,30.1,2180.64
+Jones Lang LaSalle (JLL),Philly Metro,Core5 Logistics Commerce Center ,North,Industrial,19.55922865,8032 Route 138,Bernville,PA,19506,30.1,4589.2
+Jones Lang LaSalle (JLL),Philly Metro,Old York Road,Philly Metro,Industrial,7.320270891,2015 US 206,Bordentown,NJ,8505,25.3,1099.56
+Jones Lang LaSalle (JLL),Philly Metro,Park 31A ,Central,Industrial,5.891896235,505 Wambold Rd,Souderton ,PA,18964,29,1570.8
+Jones Lang LaSalle (JLL),Philly Metro,Park 31B ,Central,Industrial,4.909067952,515 Wambold Rd,Souderton ,PA,18964,29,1570.8
+Jones Lang LaSalle (JLL),Philly Metro,Tac-Pal Logistics Center,Philly Metro,Industrial,17.15289256,201 Route 73,Palmyra ,NJ,8065,22,3012.24
+Keystone Development & Investment,Central,1K1,Central,Office,1.05,1001 Conshohocken State Road,Conshohocken,PA,19428,27.2,1161.16
+Keystone Development & Investment,Central,VFOC,Philly Metro,Office,5.16,656-676 East Swedesford Road,Wayne,PA,19087,26.5,1617
+KPG Commercial Management,Central ,Cedar Hill Shopping Center,Philly Metro,Retail,27.91496786,142-178 Rte 73,Voorhees,NJ,8043,21.9,5685.68
+Kwilecki Development,National,171 Heller Place,Philly Metro ,Industrial ,1.408861341,171 Heller Place,Bellmawr,NJ,8031,19.8,505.12
+Levin Management,National,56 Haddonfield Rd,Philly Metro,Retail,1.065426997,56 Haddonfield Rd,Cherry Hill,NJ,8002,22,594.44
+Levin Management,National,818 Haddonfield Rd,Philly Metro,Retail,1.209733701,818 Haddonfield Rd,Cherry Hill,NJ,8002,22,677.6
+Levin Management,National,RJ Vista Plaza,Philly Metro,Retail,0.4728191,221 Macdade Blvd,Folsom,PA,19033,20.1,406.56
+Lincoln Property Company,Philly Metro,Hillcrest Shopping Center,Central,Retail,8.420867769,664 E Main St,Lansdale,PA,19446,29,2008.16
+"MCB Property Management, LLC",National,Lawnside Commons,Philly Metro,Retail,12.22550505,310 White Horse Pike,Lawnside,NJ,8045,19.8,2192.96
+"MCB Property Management, LLC",National,Towne Crossing Shopping Center,Philly Metro,Retail,7.16177686,2701 Burlington-Mount Holly Rd,Burlington,NJ,8016,24.5,1453.76
+"Merion Commercial Realty, Inc.",Philly Metro,100 Lindenwood Dr,West,Office,0.7684573,100 Lindenwood Dr,Malvern,PA,19355,29.3,215.6
+"Merion Commercial Realty, Inc.",Philly Metro,101 Lindenwood Dr,West,Office,3.672842057,101 Lindenwood Dr,Malvern,PA,19355,29.3,1025.64
+"Merion Commercial Realty, Inc.",Philly Metro,200 & 300 Lindenwood Dr,West,Office,1.863980716,200 & 300 Lindenwood Dr,Malvern,PA,19355,29.3,520.52
+"Merion Commercial Realty, Inc.",Philly Metro,301 Lindenwood Dr,West,Office,3.395179063,301 Lindenwood Dr,Malvern,PA,19355,29.3,948.64
+"Merion Commercial Realty, Inc.",Philly Metro,500 Lindenwood Dr,West,Office,1.214646465,500 Lindenwood Dr,Malvern,PA,19355,29.3,338.8
+NAI Summit,North,250 Boulder Dr,North,Industrial,5.1,250 Boulder Dr,Breinigsville,PA,18031,33.1,828.52
+NAI Summit,North,30 Fretz Road,Central,Industrial,4.311501377,30 Fretz Road,Souderton,PA,18964,29,859.32
+Pen Del Real Estate,Central,175-181 Eagleview Blvd,West,Retail,2.2,175-181 Eagleview Blvd,Exton,PA,19341,26.6,492.8
+Pen Del Realty,Central ,175-181 Eagleview Blvd ,West,Retail,2.199012856,175-181 Eagleview Blvd,Exton,PA,19341,26.6,652.96
+Pen Del Realty,Central ,255 S Mt Airy Rd,West,Retail,0.526078972,255 S Mt Airy Rd,Coatesville,PA,19320,26.6,381.92
+Pen Del Realty,Central ,Bridgeport Business Park,Central,Industrial,4.185261708,401 E 4th St,Bridgeport,PA,19405,27.2,1127.28
+Pen Del Realty,Central ,Yeadon Shopping Center,Philly Metro ,Retail,2.586363636,125 Chester Ave,Yeadon,PA,19050,19.8,819.28
+Pennmark Management,Central,653 Skippack Pike,Central,Office,1.969605142,653 Skippack Pike,Blue Bell,PA,19422,27.2,652.96
+ReMax,Central,731 Skippack Pk,Central,Office,0.4,31 Skippack Pk,Blue Bell,PA ,19422,27.2,381.92
+"Roddy, Inc.",Central,1504 Grundy Ln,Central,Industrial,1.277823691,1504 Grundy Ln,Bristol,PA,19007,24.5,468.16
+Sentry Property Management,Central,2312 N Broad St,Central,Office,0.233425161,2312 N Broad St,Colmar,PA,18915,29,132.44
+Sentry Property Management,Central,917 Bethlehem Pk,Central,Retail,0.754981635,917 Bethlehem Pk,North Wales,PA,19454,29,264.88
+Sentry Property Management,Central,Costco Gas Station,Central,Retail,1.900114784,740 Upper State Rd,North Wales,PA,19454,29,271.04
+Sentry Property Management,Central,Costco Golf Roadway,Central,Retail,2.616528926,740 Upper State Rd,North Wales,PA,19454,29,271.04
+Sentry Property Management,Central,Costco Main Lot,Central,Retail,6.818480257,740 Upper State Rd,North Wales,PA,19454,29,1195.04
+Sentry Property Management,Central,Fulton Bank & Pad 3 Roadway,Central,Retail,0.531955923,917 Bethlehem Pike,North Wales,PA,19454,29,539
+Sentry Property Management,Central,Garden Golf Blvd,Central,Retail,1.618801653,Garden Golf Blvd,North Wales,PA,19454,29,271.04
+Sentry Property Management,Central,LA Fitness North Wales,Central,Retail,2.30530303,120 Garden Golf Blvd,North Wales,PA,19454,29,579.04
+Sentry Property Management,Central,Norboru,Central,Retail,0.879132231,117 Garden Golf Blvd,North Wales,PA,19454,29,194.04
+Sentry Property Management,Central,North Penn Medical Arts,Central,Medical,0.963911846,2100 N Broad St,Lansdale,PA,19446,29,264.88
+Sentry Property Management,Central,Pad 3,Central,Retail,1.210881543,917 Bethlehem Pike,North Wales,PA,19454,29,348.04
+Sentry Property Management,Central,Texas Roadhouse,Central,Retail,3.458402204,117 Garden Golf Blvd,North Wales,PA,19454,29,194.04
+Stoltz Real Estate Partners,Central,1000 N Cannon Ave,Central,Industrial,16.67008724,1000 N Cannon Ave,Lansdale,PA,19446,29,2550.24
+Stoltz Real Estate Partners,Central,120 Piccard Rd,Philly Metro,Industrial,8.985169881,120 Piccard Rd,New Castle,DE,19720,21.2,896.28
+Stoltz Real Estate Partners,Central,Spring House Village Shopping Center,Central,Retail,8.817653811,1109-1111 N Bethlehem Pike,Spring House,PA,19477,29,1811.04
+"Suburban Management Company, Inc.",Central,640 N Lewis Rd,Central,Industrial,3.704522498,640 N Lewis Rd,Royersford,PA,19468,29.2,890.12
+Sunburst Property Management,North,Liberty Plaza,North,Retail,2.166000918,1202-1236 W Liberty St,Allentown,PA,18102,33.1,535.92
+The Flynn Company,Philly Metro,1900 Frost Rd,Central,Industrial,2.179522498,1900 Frost Rd,Bristol,PA,19007,24.5,862.4
+The Flynn Company,Philly Metro,211 Sinclair Rd,Central,Industrial,2.32412764,211 Sinclair Rd,Bristol,PA,19007,24.5,1004.08
+The Flynn Company,Philly Metro,2400 Bristol Rd,Central,Office,1.879017447,2400 Bristol Rd,Bensalem,PA,19020,24.5,714.56
+The Flynn Company,Philly Metro,3 Horne Dr,Philly Metro,Industrial,0.878833792,3 Horne Dr,Folcroft,PA,19032,20.1,271.04
+The Flynn Company,Philly Metro,4 Horne Dr,Philly Metro,Industrial,0.675137741,4 Horne Dr,Folcroft,PA,19032,20.1,240.24
+The Flynn Company,Philly Metro,800 Chester Pike,Philly Metro,Office,2.464118457,800 Chester Pike,Sharon Hill,PA,19079,19.8,406.56
+The Flynn Company,Philly Metro,807 Crosby St,Philly Metro,Office,0.76322314,807 Crosby St,Chester,PA,19013,20.1,332.64
+The Flynn Company,Philly Metro,855 Dunksferry Rd,Central,Industrial,1.670179063,855 Dunksferry Rd,Bensalem,PA,19020,24.5,622.16
+The Flynn Company,Philly Metro,901 Tyrens Rd,Philly Metro,Office,0.9478191,901 Tyrens Rd,Aston,PA,19014,20.1,280.28
+The Galman Group,Central,Shopping at Foxcroft Square,Central,Retail,18.80025253,323 Old York Rd,Jenkintown,PA,19046,26.6,3732.96
+The Goldenberg Group,Central,Whitman Square,Philly Metro,Retail,19.09,9701 Roosevelt Blvd,Philadelphia,PA,19114,23.9,3806.88
+The Robbins Companies,Central,Doylestown Shopping Center,Central,Retail,13.53652433,396-480 N Main St,Doylestown,PA,18901,29,2913.68
+The Robbins Companies,Central,Turner Square,West,Retail,1.992814509,849 Paoli Pike,West Chester,PA,19380,29.3,862.4
+The Robbins Companies,Central,West Goshen Shopping Center,West,Retail,35.29100092,907-985 Paoli Pike,West Chester,PA,19380,29.3,5482.4
+Tripoint Properties,West,1060 Andrew Dr,West,Office,1.912511478,1060 Andrew Dr,West Chester,PA,19380,29.3,440.44
+Tripoint Properties,West,1060 Andrew Dr,West,Office,1.909779614,1060 Andrew Dr,West Chester,PA,19380,29.3,585.2
+Tripoint Properties,West,1060 Andrew Dr,West,Office,1.909779614,1060 Andrew Dr,West Chester,PA,19380,29.3,585.2
+Tripoint Properties,West,52 E Swedesford ,West,Office,1.573025712,52 E Swedesford ,Malvern,PA,19355,29.3,431.2
+Tripoint Properties,West,52 E Swedesford ,West,Office,1.573025712,52 E Swedesford ,Malvern,PA,19355,29.3,1078
+Tripoint Properties,West,52 E Swedesford Rd,West,Medical,1.573025712,52 E Swedesford Rd,Malvern,PA,19355,29.3,418.88
+Tripoint Properties,West,Mill Town Square,West,Retail,4.958425161,151 E Pennsylvania Ave,Downingtown,PA,19335,26.6,1829.52
+Tripoint Properties,West,Mill Town Square,West,Retail,4.958425161,151 E Pennsylvania Ave,Downingtown,PA,19335,26.6,1663.2
+Tripoint Properties,West,Mill Town Square,West,Retail,4.883494031,151 E Pennsylvania Ave,Downingtown,PA,19335,26.6,1829.52
+"TRUE Commercial Real Estate, LLC",West,5479 Pottsville Pk,West,Retail,2.712350781,5479 Pottsville Pk,Leesport,PA,19533,30.1,591.36
+"TRUE Commercial Real Estate, LLC",West,LCBC Leesport,West,Industrial,2.374655647,130 Redners Way,Leesport,PA,19533,30.1,443.52
+Watson Land,National,JW Industrial Park Route 100,North,Industrial,9.14,749 State Route 100,Allentown,PA,18106,33.1,2205.28
+Wolf Commercial Real Estate Property Management LLC (WCRE),Philly Metro,Spring House Plaza,Central,Retail,0.738728191,901 N Bethlehem Pike,Lower Gwynedd,PA,19002,26.5,271.04

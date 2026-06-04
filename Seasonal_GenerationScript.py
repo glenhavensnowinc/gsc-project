@@ -22,7 +22,7 @@ from xgboost import XGBRegressor
 from lightgbm import LGBMRegressor
 
 print("Working directory:", os.getcwd())
-data_path = "data/NewFull.csv"  # <- Updated to your new file
+data_path = "UpdatedProperties_15YearSnowfall.csv"
 
 def load_and_clean(path):
     """Load and perform initial cleaning of the data."""
@@ -94,10 +94,10 @@ def create_core_features(df):
     df['is_large_property'] = (df['Total Acreage'] > acreage_67).astype(int)
     
     # === WEATHER FEATURES ===
-    df['snowfall_per_acre']      = df['Avg Snowfall (3-Year)'] / (df['Total Acreage'] + 1)
-    df['snowfall_x_log_acreage'] = df['Avg Snowfall (3-Year)'] * df['log_acreage']
-    df['snowfall_squared']       = df['Avg Snowfall (3-Year)'] ** 2
-    df['log_snowfall']           = np.log1p(df['Avg Snowfall (3-Year)'])
+    df['snowfall_per_acre']      = df['Avg Snowfall (15-Year)'] / (df['Total Acreage'] + 1)
+    df['snowfall_x_log_acreage'] = df['Avg Snowfall (15-Year)'] * df['log_acreage']
+    df['snowfall_squared']       = df['Avg Snowfall (15-Year)'] ** 2
+    df['log_snowfall']           = np.log1p(df['Avg Snowfall (15-Year)'])
     
     # === NEW SIDEWALK FEATURES ===
     df['sidewalk_acreage']       = df['Sidewalk Acreage']
@@ -119,7 +119,7 @@ def create_regional_features(df):
     regional_stats = df.groupby('Property Region (When Bid)').agg({
         'SubContractor Price Per Acre': 'mean',
         'Total Acreage':               'mean',
-        'Avg Snowfall (3-Year)':       'mean'
+        'Avg Snowfall (15-Year)':       'mean'
     })
     regional_stats.columns = [f'region_{col}_mean' for col in regional_stats.columns]
     
@@ -149,11 +149,11 @@ def build_simple_preprocessor(df):
     regional_features = [
         'region_SubContractor Price Per Acre_mean',
         'region_Total Acreage_mean',
-        'region_Avg Snowfall (3-Year)_mean'
+        'region_Avg Snowfall (15-Year)_mean'
     ]
     all_features   = core_features + regional_features
     numeric_feats  = [f for f in all_features if f in df.columns]
-    log_feats      = ['Total Acreage', 'Avg Snowfall (3-Year)', 'Sidewalk Acreage']
+    log_feats      = ['Total Acreage', 'Avg Snowfall (15-Year)', 'Sidewalk Acreage']
     
     print(f"Using {len(numeric_feats)} core+sidewalk features")
     
@@ -399,7 +399,7 @@ def main():
     example_property = pd.DataFrame([{
         "Total Acreage": 7.72,
         "Complexity (1-5)": 3,
-        "Avg Snowfall (3-Year)": 9.1,
+        "Avg Snowfall (15-Year)": 9.1,
         "Property Type": "Office",
         "Property Region (When Bid)": "Philly Metro",
         "SubContractor Price Per Acre": 0,  # Placeholder
@@ -413,7 +413,7 @@ def main():
     final_bid = predict_final_price(model, example_property, feature_cols, multiplier_per_level=0.03, verbose=True)
 
     print(f"\nExample Property Details:")
-    for col in ['Total Acreage', 'Complexity (1-5)', 'Avg Snowfall (3-Year)', 'Property Type']:
+    for col in ['Total Acreage', 'Complexity (1-5)', 'Avg Snowfall (15-Year)', 'Property Type']:
         if col in example_property.columns:
             print(f"  {col}: {example_property[col].iloc[0]}")
 
